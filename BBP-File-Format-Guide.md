@@ -1,6 +1,6 @@
 This page describes the format for the files used in Broadband Platform Simulations. The simple source description (SRC) and the station list (STL) files are inputs to Broadband Platform simulations, and must be provided for every run. The velocity model file is part of a velocity model configuration package and is also an input to the platform. A single velocity model file can be shared among several simulations using the same region. Time history (BBP) files are produced by the Platform for each station included in the station list. The Broadband Platform workflow description (XML) file is an intermediate product of the Broadband Platform. It is produced automatically by the Platform, but can also be provided by the user in cases where script automation is used to replace the interactive prompts of the Platform.
 
-## Simple Source Description (SRC) file
+### Simple Source Description (SRC) file
 
 Below is a sample SRC file, used to describe the 1989 Loma Prieta earthquake in Northern California:
 
@@ -37,7 +37,7 @@ In the second part of the file, where model-specific parameters are located, DWI
 
 Finally, the CORNER_FREQ parameter is only used by the UCSB method. This parameters specifies the frequency at which the Fourier Amplitude Spectrum (FAS) of the moment rate spectrum decays at a rate of ~ -2 from the flat part of the spectrum, in log log domain. There is a relationship between the corner frequency and the average stress drop, e.g. (Brune 1970 and 1971). For specific regions, the stress drop is a parameter and can be measured from regional seismicity. In practice, look at the regional seismicity, calculate stress drops. From these calculations one can choose the appropriate stress drop and compute the corner frequency from the actual moment, rupture area and chosen stress drop.
 
-## Station List (STL) file
+### Station List (STL) file
 
 Below is a sample STL file, with the stations used in the 1989 Loma Prieta earthquake:
 
@@ -88,7 +88,7 @@ Below is a sample STL file, with the stations used in the 1989 Loma Prieta earth
 
 Each line in the station list (STL) file contains information about one station used in the simulation. Lines starting with '#' are comments and are ignored by the Broadband Platform. Each line should contain at least 3 parameters, but can also optionally include a total of 4 or 6 parameters. The first 3 parameters (required) are longitude, latitude, and station name. Latitude and longitude should be provided in decimal degrees (if converting from degrees, minutes, and seconds, the latitude of 37 degrees, 30 minutes, and 0 seconds should be specified as 37.5). The station name is an identifier for the station and should contain between 3 and 10 characters. These 3 parameters form the minimum set required for each of the stations. Optionally, a station can include a 4th parameter, the Vs30 (specified in meters per second) for the particular location where the station is located. Also optionally, each station can include 2 more parameters that specify the frequency range (in Hertz) where recordings for a specific station are valid. These 2 values, used only when the platform runs in validation mode, are used to filter untrusted data out of the Goodness of Fit (GoF) plots. Please note that it is not possible to include the frequency ranges without including the Vs30 parameter. If the frequency range is not specified, the Broadband Platform will use the entire 0.1Hz to 100Hz range for the GoF plots.
 
-## Time History (BBP) file
+### Time History (BBP) file
 
 Below is a sample time series (BBP) file, produced by the Broadband Platform:
 
@@ -125,7 +125,7 @@ In the BBP file, lines beginning with a '%' or '#' are considered comments and s
 
 The rest of the file is organized in 4 columns containing the actual time series data. As indicated in the file's header, the first column corresponds to the timestamp (in seconds), and the last 3 columns correspond to the 3 components - 2 horizontals (north/south and east/west), and 1 vertical (up/down). For a velocity time history, the units indicated at the top of the file will be cm/s and for an acceleration time history, they will be cm/s/s. Each line in the file corresponds to a data point, spaced DT seconds apart from the next point.
 
-## Velocity Model File
+### Velocity Model File
 
 In the Broadband Platform, 1D velocity model files are part of a velocity model package in the Platform, and are generally tied to a region. All Broadband Platform simulations using that specific region will share the same velocity model file.
 
@@ -133,7 +133,7 @@ In the velocity model file, the first line indicates how many layers compose the
 
 Currently available 1D velocity models are:
 
-### LA Basin
+#### LA Basin
 
 [Velocity Profile for LA Basin](https://scec.usc.edu/scecpedia/File:La_basin.png)
 
@@ -159,7 +159,7 @@ Currently available 1D velocity models are:
 999.0000   7.8000   4.5000   3.2000   450.00   225.00
 ```
 
-### Mojave
+#### Mojave
 
 [Velocity Profile for the Mojave Region](https://scec.usc.edu/scecpedia/File:Mojave.png)
 
@@ -185,7 +185,7 @@ Currently available 1D velocity models are:
    999.0000     7.8000     4.5000     3.2000     450.00     225.00
 ```
 
-### Northern California
+#### Northern California
 
 [Velocity Profile for Northern California](https://scec.usc.edu/scecpedia/File:Nocal.png)
 
@@ -211,7 +211,7 @@ Currently available 1D velocity models are:
 999.0000   7.8000   4.4000   3.3000   440.00   220.00
 ```
 
-### Eastern United States
+#### Eastern United States
 
 [Velocity Profile for the Eastern United States](https://scec.usc.edu/scecpedia/File:Ceus_1k.png)
 
@@ -242,7 +242,7 @@ Currently available 1D velocity models are:
    999.0000     8.4300     4.8700     3.5193    2900.00    2900.00
 ```
 
-### Eastern Canada
+#### Eastern Canada
 
 [Velocity Profile for Eastern Canada](https://scec.usc.edu/scecpedia/File:Canada_1k.png)
 
@@ -274,7 +274,7 @@ Currently available 1D velocity models are:
    999.0000     8.4300     4.8700     3.5193    2900.00    2900.00
 ```
 
-### Central Japan
+#### Central Japan
 
 [Velocity Profile for Central Japan](https://scec.usc.edu/scecpedia/File:Central_japan.png)
 
@@ -296,7 +296,7 @@ Currently available 1D velocity models are:
    999.0000     7.8000     4.5000     3.3000     450.00     225.00
 ```
 
-### Western Japan
+#### Western Japan
 
 [Velocity Profile for Western Japan](https://scec.usc.edu/scecpedia/File:Western_japan.png)
 
@@ -318,7 +318,7 @@ Currently available 1D velocity models are:
    999.0000     7.8000     4.5000     3.3000     450.00     225.00
 ```
 
-## Broadband Platform Workflow Description (XML) File
+### Broadband Platform Workflow Description (XML) File
 
 The Broadband Platform uses a XML file to describe the workflow, or processing sequence, required to produce all simulation results. In the workflow description, the <BBP_Modules> section includes a list of all modules that need to run, in the required sequence, with the necessary parameters. For each module, the file contains a <BBP_Module> element, that names the module, includes the files needed to be copied to the indata directory before the module is executed, and the arguments needed for the module to produce the required results. File paths can be absolute paths, or can be referenced to one of Broadband's environmental variables. For example, "BBP_INSTALL_VAL" and "BBP_INSTALL_GF" will refer to the base directories where validation packages and velocity model packages are installed. A workflow description file is produced automatically by the Platform as the user walks through the interactive prompt. It is written to the xml directory before the simulation starts.
 
