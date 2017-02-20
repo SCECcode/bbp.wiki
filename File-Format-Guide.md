@@ -690,3 +690,23 @@ The Broadband Platform uses a XML file to describe the workflow, or processing s
 	</BBP_Modules>
 </BBP_Run_Specification>
 ```
+
+### Option File
+
+Option files contain responses to the prompts in the platform. You can use them with the -o option to run_bbp.py. The responses have to match the prompts exactly. For example, if you craft an option file assuming a certain order of station lists (stl) or source descriptions (src) files in the run directory and there is a different set of files there it will potentially cause the Broadband Platform to pick a wrong file or possibly abort. Whenever a list of method, files, velocity models, or validation events is presented, the user can use either name or number to select that option. Picking the name avoids problems with the ordering. Option files are recommended to perform a series of runs with different inputs or different modules. If you have a run you perform regularly, it's better practice to run the platform with the -g option and the option file to produce an XML description, which are more complete descriptions of the workflow.
+
+```
+ #optional comments
+ %using either symbol
+ n #comments
+ y % can go
+ 1 # here
+ LABasin # velocity model
+ ...
+```
+
+Use with:
+
+```
+ $ ./run_bbp.py -o <option file>
+```
