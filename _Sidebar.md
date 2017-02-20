@@ -1,6 +1,7 @@
 1. [Home](https://github.com/SCECcode/BBP/wiki)
 + [Methods and Modules](https://github.com/SCECcode/BBP/wiki/Methods and Modules)
-+ [Running the Broadband Platform](https://github.com/SCECcode/BBP/wiki/Running the Broadband Platform)
++ [Running Tests](https://github.com/SCECcode/BBP/wiki/Running Tests)
++ [Running Simulations](https://github.com/SCECcode/BBP/wiki/Running Simulations)
 + [Data Products](https://github.com/SCECcode/BBP/wiki/Data Products)
 + [File Format Guide](https://github.com/SCECcode/BBP/wiki/File Format Guide)
 + [FAQ](https://github.com/SCECcode/BBP/wiki/FAQ)
