@@ -2,4 +2,5 @@
 + [Data Products](https://github.com/SCECcode/BBP/wiki/Data Products)
 + [File Format Guide](https://github.com/SCECcode/BBP/wiki/File Format Guide)
 + [FAQ](https://github.com/SCECcode/BBP/wiki/FAQ)
++ [Troubleshooting](https://github.com/SCECcode/BBP/wiki/Troubleshooting)
 + [Acknowledging](https://github.com/SCECcode/BBP/wiki/Acknowledging)
