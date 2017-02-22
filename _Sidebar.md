@@ -2,6 +2,7 @@
 + [Methods and Modules](https://github.com/SCECcode/BBP/wiki/Methods and Modules)
 + [Running Tests](https://github.com/SCECcode/BBP/wiki/Running Tests)
 + [Running Simulations](https://github.com/SCECcode/BBP/wiki/Running Simulations)
++ [Release Notes](https://github.com/SCECcode/BBP/wiki/Release Notes)
 + [Data Products](https://github.com/SCECcode/BBP/wiki/Data Products)
 + [File Format Guide](https://github.com/SCECcode/BBP/wiki/File Format Guide)
 + [FAQ](https://github.com/SCECcode/BBP/wiki/FAQ)
