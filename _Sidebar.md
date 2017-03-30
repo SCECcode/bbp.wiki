@@ -1,4 +1,6 @@
-1. [Home](https://github.com/SCECcode/BBP/wiki)
+BBP Documentation
+
++ [Introduction](https://github.com/SCECcode/BBP/wiki)
 + [Methods and Modules](https://github.com/SCECcode/BBP/wiki/Methods-and-Modules)
 + [Installation](https://github.com/SCECcode/BBP/wiki/Installation)
 + [Running Tests](https://github.com/SCECcode/BBP/wiki/Running-Tests)
