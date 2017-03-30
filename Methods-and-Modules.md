@@ -8,6 +8,7 @@ To perform a simulation, a user selects a method, including optional modules. Cu
 * Composite Source Model (CSM - Under development)
 * EXSIM
 * SONG
+* Irikura Recipe Method 1
 
 ### Modules
 
@@ -17,10 +18,10 @@ The Broadband Platform consists of a series of modules. There are two main types
 
 All simulations must include a module that creates synthetic seismograms. In some methods, there are separate low-frequency and high-frequency modules, while in other methods, these two steps are done by a single module. Rupture generation and site response are optional science modules. Users may select the following different implementations of each of these modules:
 
-* Rupture generation: GP, UCSB, SONG
+* Rupture generation: GP, UCSB, SONG, Irikura Recipe Method 1
 * Low-frequency: GP, UCSB, CSM, EXSIM
 * High-frequency: GP, UCSB, SDSU, CSM, EXSIM
-* Site response: GP, UCSB, SDSU
+* Site response: GP, UCSB
 
 #### Post-processing Modules
 
