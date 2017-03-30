@@ -12,7 +12,7 @@ For a large number of runs, or if the user is repeating a specific run, this can
 
 An option file provides responses to all the questions that the platform poses. The format is described in [File Formats], but it's basically a text file, 1 entry per line, with support for comments. It can be fed to the platform using the -o option.
 
-The platform will also accept XML files containing a full description of a run. The schema for these files is given in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide). These files are also produced by the platform after every simulation, and placed in xml/<simulation ID>.xml. So if you want to rerun a simulation, you can point the platform to the XML file from that simulation using the -x option. Note that a new simulation ID will be assigned to the run, so there is no risk of overwriting previous simulation results.
+The platform will also accept XML files containing a full description of a run. The schema for these files is given in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide). These files are also produced by the platform after every simulation, and placed in xml/<simulation ID>.xml. So if you want to rerun a simulation, you can point the platform to the XML file from that simulation using the -x option. Note that a new simulation ID will be assigned to the run, so there is no risk of overwriting previous simulation results.
 
 ### Available Options
 
@@ -61,13 +61,13 @@ To run a validation simulation, go to the data/run directory and run run_bbp.py.
  ...
 ```
 
-No input files are required by the user. However, you may wish to customize the validation simulation by selecting an alternate source description (src file) or a reduced station list to speed up the computations. You can put your own source description andor station list into the run directory (the format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide)) or you can tell the platform where each file is located by using an absolute path. Note that any stations which do not have observed seismograms will not be included in the automatically generated goodness-of-fit comparison.
+No input files are required by the user. However, you may wish to customize the validation simulation by selecting an alternate source description (src file) or a reduced station list to speed up the computations. You can put your own source description andor station list into the run directory (the format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide)) or you can tell the platform where each file is located by using an absolute path. Note that any stations which do not have observed seismograms will not be included in the automatically generated goodness-of-fit comparison.
 
 In addition to the low-frequency modules which compute seismograms using 1D Green's Tensors, certain methods allow validation events to be also run using precomputed seismograms to supply the low-frequency.
 
 ### User-defined Simulations
 
-To run a user-defined simulation, two input files are required, a source description (src file) and a station list (stl file). For certain methods, the source description can either be in SRF format or a simple source description (the format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide)). Other methods will always require a simple source description (src file). To run a user-defined simulation, run run_bbp.py.
+To run a user-defined simulation, two input files are required, a source description (src file) and a station list (stl file). For certain methods, the source description can either be in SRF format or a simple source description (the format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide)). Other methods will always require a simple source description (src file). To run a user-defined simulation, run run_bbp.py.
 
 ```
  $ cd $BBP_DATA_DIR/run
@@ -100,7 +100,7 @@ To run a user-defined simulation, two input files are required, a source descrip
 
 You may then choose the method you would like to run:
 
-````
+```
  The Broadband Platform includes several scientific methods that can be
  used to calculate synthetic seismograms.
  
@@ -140,7 +140,7 @@ The Broadband Platform also produces a station_map.kml file that can be opened i
 
 When running the Broadband Platform, you have the option to generate plots of velocity and acceleration seismograms for each station. Plots of these files can be found in outdata/<simulation ID>/<simulation ID>.<station>_<velocity or acceleration>_seis.png.
 
-The raw seismogram data is available in outdata/<simulation ID>/<simulation ID>.<station>.vel.bbp (velocity) and outdata/<simulation ID>.<station>.acc.bbp (acceleration).  Its format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide).
+The raw seismogram data is available in outdata/<simulation ID>/<simulation ID>.<station>.vel.bbp (velocity) and outdata/<simulation ID>.<station>.acc.bbp (acceleration).  Its format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 #### Response Spectra
 
@@ -150,7 +150,7 @@ The RotD50 code, run at the end of each simulation, calculates the response spec
  outdata/<simulation ID>/<simulation ID>.<station>.rd50
 ```
 
-in the format described in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide).
+in the format described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 #### Goodness-of-fit
 
@@ -394,7 +394,7 @@ Again, when the run completes, in about 15 minutes, you can find results in the 
 
 #### Sample User-defined Southern California simulation with source description ==
 
-Next let's try running a user-defined event. Copy the files $BBP_DIR/examples/scenario_1_station/nr_one_stat.stl and $BBP_DIR/examples/scenario_1_station/user_eq.src to the $BBP_DATA_DIR/run directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File Format Guide).
+Next let's try running a user-defined event. Copy the files $BBP_DIR/examples/scenario_1_station/nr_one_stat.stl and $BBP_DIR/examples/scenario_1_station/user_eq.src to the $BBP_DATA_DIR/run directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 ```
  $ run_bbp.py 
