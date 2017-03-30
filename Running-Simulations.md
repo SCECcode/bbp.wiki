@@ -116,13 +116,13 @@ You may then choose the method you would like to run:
 
 ### Logging
 
-During the run, log files will be produced in logs/<simulation ID>/<simulation ID>.<module name>.log.  If the platform fails, this is a good place to look to determine the error. Additionally, any fatal errors will be recorded in fatal_error.log.
+During the run, log files will be produced in `logs/<simulation ID>/<simulation ID>.<module name>.log`.  If the platform fails, this is a good place to look to determine the error. Additionally, any fatal errors will be recorded in fatal_error.log.
 
-Metadata capturing all the executable calls is located in tmpdata/<simulation ID>/metadata.txt for careful tracing of exactly what was called.  Both the log files and metadata can be useful if troubleshooting an issue.
+Metadata capturing all the executable calls is located in `tmpdata/<simulation ID>/metadata.txt` for careful tracing of exactly what was called. Both the log files and metadata can be useful if troubleshooting an issue.
 
 ### Data Products
 
-The platform produces a variety of data products. All data products are located in outdata/<simulation ID>. The ouput folder has a index-<simulation ID>.html file with a listing of all the data products in the output folder. You can open the index file on your browser window and then click through all data products. Image files can be displayed by clicking on the link to the file in the index.html page. The .bbp and .list files will be displayed as text files in the browser. On Mac OS X, you can see these data products by opening the outdata folder in Finder and double clicking on the specific file. On most Linux systems, you can show images using display:
+The platform produces a variety of data products. All data products are located in `outdata/<simulation ID>`. The ouput folder has a `index-<simulation ID>.html` file with a listing of all the data products in the output folder. You can open the index file on your browser window and then click through all data products. Image files can be displayed by clicking on the link to the file in the index.html page. The .bbp and .list files will be displayed as text files in the browser. On Mac OS X, you can see these data products by opening the outdata folder in Finder and double clicking on the specific file. On most Linux systems, you can show images using display:
 
 ```
  $ display <PNG file>
@@ -132,15 +132,15 @@ Make sure you have X11 forwarding enabled.
 
 #### Station Map
 
-To help visualize the stations in relationship to the fault, the platform produces a PNG file displaying station locations with red circles and the fault plane with a black line. You can find this file in outdata/<simulation ID>/station_map.png.
+To help visualize the stations in relationship to the fault, the platform produces a PNG file displaying station locations with red circles and the fault plane with a black line. You can find this file in `outdata/<simulation ID>/station_map.png`.
 
 The Broadband Platform also produces a station_map.kml file that can be opened in Google Earth and will show the fault location and stations with their labels. This file is useful to identify the individual stations on the map.
 
 #### Seismograms
 
-When running the Broadband Platform, you have the option to generate plots of velocity and acceleration seismograms for each station. Plots of these files can be found in outdata/<simulation ID>/<simulation ID>.<station>_<velocity or acceleration>_seis.png.
+When running the Broadband Platform, you have the option to generate plots of velocity and acceleration seismograms for each station. Plots of these files can be found in `outdata/<simulation ID>/<simulation ID>.<station>_<velocity or acceleration>_seis.png`.
 
-The raw seismogram data is available in outdata/<simulation ID>/<simulation ID>.<station>.vel.bbp (velocity) and outdata/<simulation ID>.<station>.acc.bbp (acceleration).  Its format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
+The raw seismogram data is available in `outdata/<simulation ID>/<simulation ID>.<station>.vel.bbp` (velocity) and `outdata/<simulation ID>.<station>.acc.bbp` (acceleration).  Its format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 #### Response Spectra
 
@@ -156,15 +156,15 @@ in the format described in [File Formats](https://github.com/SCECcode/BBP/wiki/F
 
 If you run a goodness-of-fit module, several additional data products are produced. Two goodness-of-fit modules are available in Broadband.
 
-* GP Goodness-of-fit: The goodness-of-fit comparison is performed by comparing the response spectra of a set of calculated seismograms to seismograms from another simulation or observed seismograms. For each station involved in the comparison, a plot comparing the response spectra calculated by the RotD50 module can be found in outdata/<simulation ID>/<comparison label>_<simulation ID>/<station>rotd50.png. A plot showing the seismograms on top and bottom can be found at outdata/<comparison label>_<simulation ID>_<station>_overlay.png. The seismogram comparison plot also includes a comparison of the arias duration. Finally, a goodness-of-fit plot with data from RotD50 is generated. It can can be found at gof-<comparison label>-<simulation ID>_r0-<cutoff distance>-rotd50.png.
+* GP Goodness-of-fit: The goodness-of-fit comparison is performed by comparing the response spectra of a set of calculated seismograms to seismograms from another simulation or observed seismograms. For each station involved in the comparison, a plot comparing the response spectra calculated by the RotD50 module can be found in `outdata/<simulation ID>/<comparison label>_<simulation ID>/<station>rotd50.png`. A plot showing the seismograms on top and bottom can be found at `outdata/<comparison label>_<simulation ID>_<station>_overlay.png`. The seismogram comparison plot also includes a comparison of the arias duration. Finally, a goodness-of-fit plot with data from RotD50 is generated. It can can be found at `gof-<comparison label>-<simulation ID>_r0-<cutoff distance>-rotd50.png`.
 
    Note that at least 3 stations must be run for goodness-of-fit to be valid. If fewer than 3 stations are run, no goodness of fit calculation will be performed.
 
-* SDSU Goodness-of-fit: The SDSU goodness-of-fit module can compute several GoF measures. The goodness-of-fit comparison is performed by comparing the synthetic seismogram to the observed seismogram for each of the sites. For each GoF measure computed, a summary file labeled GOF_<measure>.list is generated with the GoF values for each of the sites. A weighted sum of GoF measures called site-fit is available in gof_summary.txt file. If the simulation was run with three or more sites in the station list, GoF map plots will be available in the output directory as <simulation ID>_<Gof measure>_map.png. If PGA or PGV GoF values are computed a set of overlay plots showing the observed and synthetic seismograms on top and bottom will be available as outdata/gof_plots/<simulation ID>_<station>_match_<format>_overlay.png files.
+* SDSU Goodness-of-fit: The SDSU goodness-of-fit module can compute several GoF measures. The goodness-of-fit comparison is performed by comparing the synthetic seismogram to the observed seismogram for each of the sites. For each GoF measure computed, a summary file labeled `GOF_<measure>.list` is generated with the GoF values for each of the sites. A weighted sum of GoF measures called site-fit is available in gof_summary.txt file. If the simulation was run with three or more sites in the station list, GoF map plots will be available in the output directory as `<simulation ID>_<Gof measure>_map.png`. If PGA or PGV GoF values are computed a set of overlay plots showing the observed and synthetic seismograms on top and bottom will be available as `outdata/gof_plots/<simulation ID>_<station>_match_<format>_overlay.png` files.
 
 #### Rupture files
 
-When a user-defined event is simulated, the user has the option to run a rupture generator. This generator produces an SRF file, found in outdata/<simulation ID>/*.srf.  This file can be put in the run directory and used in future runs.  Additionally, the platform produces a plot of the cumulative slip on the fault surface, outdata/<simulation ID>/<SRF prefix>.png.
+When a user-defined event is simulated, the user has the option to run a rupture generator. This generator produces an SRF file, found in `outdata/<simulation ID>/*.srf`.  This file can be put in the run directory and used in future runs.  Additionally, the platform produces a plot of the cumulative slip on the fault surface, `outdata/<simulation ID>/<SRF prefix>.png`.
 
 ### Examples
 
@@ -246,7 +246,7 @@ In that directory you will find:
 
 Validation runs can take a long time. The time needed to generate each low-frequency seismogram will generaly increase with the magnitude of the event, taking more than 1 hour per station for earthquakes with Mw > 7.2. Sometimes you might want to run with a reduced station list so the simulation will run faster.
 
-Copy the station list from $BBP_DIR/doc/examples/northridge_3_stations into the run directory, which should be $BBP_DATA_DIR/run. Take a look at the format of the station file:
+Copy the station list from `$BBP_DIR/doc/examples/northridge_3_stations` into the run directory, which should be `$BBP_DATA_DIR/run`. Take a look at the format of the station file:
 
 ```
  $ more northridge_3_stations.stl
@@ -324,7 +324,7 @@ Now, run the platform, using a different station list. To do this, you will need
  ? 1
 ```
 
-You will see a list of station list files that you have in your run directory. For this example, we only have the northridge_3_stations.stl file that we copied from the examples directory. You could have more files in the run directory if you have already tried other unit and acceptance tests. For this example, just select the northridge_3_stations.stl file.
+You will see a list of station list files that you have in your run directory. For this example, we only have the `northridge_3_stations.stl` file that we copied from the examples directory. You could have more files in the run directory if you have already tried other unit and acceptance tests. For this example, just select the `northridge_3_stations.stl` file.
 
 ```
  Here are the BBP station list files in the run directory.
@@ -390,11 +390,11 @@ You will see a list of station list files that you have in your run directory. F
  Do you want to calculate additional metrics (y/n)? n
 ```
 
-Again, when the run completes, in about 15 minutes, you can find results in the output directory. You'll notice far fewer files, as only 3 stations were run instead of 133. The goodness-of-fit plots won't look very good - more stations are really needed to get an accurate plot. In the $BBP_DIR/doc/examples/northridge_3_stations/results directory you will find pre-calculated results for a few of the methods (GP and UCSB). You should obtain results equivalent to those.
+Again, when the run completes, in about 15 minutes, you can find results in the output directory. You'll notice far fewer files, as only 3 stations were run instead of 133. The goodness-of-fit plots won't look very good - more stations are really needed to get an accurate plot. In the `$BBP_DIR/doc/examples/northridge_3_stations/results` directory you will find pre-calculated results for a few of the methods (GP and UCSB). You should obtain results equivalent to those.
 
 #### Sample User-defined Southern California simulation with source description ==
 
-Next let's try running a user-defined event. Copy the files $BBP_DIR/examples/scenario_1_station/nr_one_stat.stl and $BBP_DIR/examples/scenario_1_station/user_eq.src to the $BBP_DATA_DIR/run directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
+Next let's try running a user-defined event. Copy the files `$BBP_DIR/examples/scenario_1_station/nr_one_stat.stl` and `$BBP_DIR/examples/scenario_1_station/user_eq.src` to the `$BBP_DATA_DIR/run` directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 ```
  $ run_bbp.py 
