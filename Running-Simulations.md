@@ -10,7 +10,7 @@ The platform can be run in multiple modes. The default is interactive mode, in w
 
 For a large number of runs, or if the user is repeating a specific run, this can be tedious. The platform provides two other ways to describe a run, with an option file or an XML description.
 
-An option file provides responses to all the questions that the platform poses. The format is described in [File Formats], but it's basically a text file, 1 entry per line, with support for comments. It can be fed to the platform using the -o option.
+An option file provides responses to all the questions that the platform poses. The format is described in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide), but it's basically a text file, 1 entry per line, with support for comments. It can be fed to the platform using the -o option.
 
 The platform will also accept XML files containing a full description of a run. The schema for these files is given in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide). These files are also produced by the platform after every simulation, and placed in xml/<simulation ID>.xml. So if you want to rerun a simulation, you can point the platform to the XML file from that simulation using the -x option. Note that a new simulation ID will be assigned to the run, so there is no risk of overwriting previous simulation results.
 
@@ -43,7 +43,7 @@ To run a validation simulation, go to the data/run directory and run run_bbp.py.
 ```
  $ cd $BBP_DATA_DIR/run
  $ run_bbp.py
- Welcome to the SCEC Broadband Platform version 16.5.0.
+ Welcome to the SCEC Broadband Platform version 17.3.0.
  ================================================================================
  
  Please select the Broadband Platform mode of operation:
@@ -72,7 +72,7 @@ To run a user-defined simulation, two input files are required, a source descrip
 ```
  $ cd $BBP_DATA_DIR/run
  $ run_bbp.py
- Welcome to the SCEC Broadband Platform version 16.5.0.
+ Welcome to the SCEC Broadband Platform version 17.3.0.
  ================================================================================
  
  Please select the Broadband Platform mode of operation:
@@ -87,13 +87,14 @@ To run a user-defined simulation, two input files are required, a source descrip
  
  Please select a velocity model (either number or name is ok):
  
- (1) NOCAL
- (2) Mojave
- (3) LABasin
- (4) CentralJapan
- (5) Canada1k
- (6) WesternJapan
- (7) CEUS1k
+ (1) CEUS1k
+ (2) CentralJapan
+ (3) Canada1k
+ (4) CentralUS
+ (5) NOCAL
+ (6) LABasin
+ (7) WesternJapan
+ (8) Mojave
  ?
  ...
 ```
@@ -111,6 +112,7 @@ You may then choose the method you would like to run:
  (4) EXSIM
  (5) CSM (Composite Source Model) - Beta Version
  (6) Song
+ (7) Irikura Recipe Method 1
  ?
 ```
 
@@ -188,7 +190,7 @@ You don't need to move any files for this. Notice that we will be using the EXSI
 
 ```
  $ run_bbp.py
- Welcome to the SCEC Broadband Platform version 16.5.0
+ Welcome to the SCEC Broadband Platform version 17.3.0
  ================================================================================
  
  Please select the Broadband Platform mode of operation:
@@ -215,6 +217,7 @@ You don't need to move any files for this. Notice that we will be using the EXSI
  (4) EXSIM
  (5) CSM (Composite Source Model) - Beta Version
  (6) Song
+ (7) Irikura Recipe Method 1
  ? 4
  ================================================================================
  SRC file: /home/sarah/bbp/bbp_val/Northridge/common/nr_v14_02_1.src
@@ -232,15 +235,15 @@ This simulation should take about 30 minutes (as opposed to about 12+ hours if u
 
 In that directory you will find:
 
-* HTML Directory Listing (index-<simulation ID>.html)
-* Velocity seismograms (<simulation ID>.<station>.vel.bbp)
-* Acceleration seismograms (<simulation ID>.<station>.acc.bbp)
-* Plots of velocity seismograms (<simulation ID>.<station>_velocity_seis.png)
-* Plots of acceleration seismograms (<simulation ID>.<station>_acceleration_seis.png)
-* Response spectra RotD50 files (<simulation ID>.<station>.rd50)
-* Plots comparing simulated and observed seismograms (Northridge_<simulation ID>_<station>_overlay.png)
-* Plots comparing simulated and observed RotD50 response spectra (Northridge_<simulation ID>_<station>_rotd50.png)
-* Overall RotD50 goodness-of-fit plots (gof-Northridge-<simulation ID>_r0-120-rd50.png)
+* HTML Directory Listing (`index-<simulation ID>.html`)
+* Velocity seismograms (`<simulation ID>.<station>.vel.bbp`)
+* Acceleration seismograms (`<simulation ID>.<station>.acc.bbp`)
+* Plots of velocity seismograms (`<simulation ID>.<station>_velocity_seis.png`)
+* Plots of acceleration seismograms (`<simulation ID>.<station>_acceleration_seis.png`)
+* Response spectra RotD50 files (`<simulation ID>.<station>.rd50`)
+* Plots comparing simulated and observed seismograms (`Northridge_<simulation ID>_<station>_overlay.png`)
+* Plots comparing simulated and observed RotD50 response spectra (`Northridge_<simulation ID>_<station>_rotd50.png`)
+* Overall RotD50 goodness-of-fit plots (`gof-Northridge-<simulation ID>_r0-120-rd50.png`)
 
 #### Sample Northridge Validation simulation, custom stations
 
@@ -262,7 +265,7 @@ Now, run the platform, using a different station list. To do this, you will need
 
 ```
  $ run_bbp.py --expert
- Welcome to the SCEC Broadband Platform version 16.5.0.
+ Welcome to the SCEC Broadband Platform version 17.3.0.
  ================================================================================
  
  Please select the Broadband Platform mode of operation:
@@ -291,6 +294,7 @@ Now, run the platform, using a different station list. To do this, you will need
  (6) EXSIM
  (7) CSM (Composite Source Model) - Beta Version
  (8) Song
+ (9) Irikura Recipe Method 1
  ? 1
  ================================================================================
  
@@ -398,7 +402,7 @@ Next let's try running a user-defined event. Copy the files `$BBP_DIR/examples/s
 
 ```
  $ run_bbp.py 
- Welcome to the SCEC Broadband Platform version 16.5.0.
+ Welcome to the SCEC Broadband Platform version 17.3.0.
  ================================================================================
  
  Please select the Broadband Platform mode of operation:
@@ -436,6 +440,7 @@ Since we are running a Southern California event, we select the LABasin velocity
  (4) EXSIM
  (5) CSM (Composite Source Model) - Beta Version
  (6) Song
+ (7) Irikura Recipe Method 1
  ? 1
  
  ================================================================================
@@ -445,7 +450,7 @@ Since we are running a Southern California event, we select the LABasin velocity
  magnitude, and mechanism.
  
  Do you want to
-    (1) select a source description in /Users/fsilva/Work/svn/temp/bbp_sims/run
+    (1) select a source description in /home/sarah/bbp/bbp_data/run
         OR
     (2) enter the path of a source description file
  ? 1
