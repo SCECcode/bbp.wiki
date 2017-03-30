@@ -48,14 +48,15 @@
 
     If you use this approach, you may find that you need to add other python modules (in addition to scipy) such as matplotlib, pyproj, and basemap. However, once you add all the required python modules, the Broadband Platform software should run. 
 
-* When I run the UnitTests.py, I get the warnings. I wonder if I can ignore the warnings. what do I do next?
+* When I run the UnitTests.py, I get a few warnings. I wonder if I can ignore these warnings, what do I do next?
+  * When running BBP's unit tests, you will sometime see warning messages like these:
+    ```
+    test_rmg (test_rmg.TestRMG) ... /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/core/fromnumeric.py:225: VisibleDeprecationWarning: using a non-integer number instead of an integer will result in an error in the future
+    return reshape(newshape, order=order)
+    /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/core/numeric.py:190: VisibleDeprecationWarning: using a non-integer number instead of an integer will result in an error in the future
+    a = empty(shape, dtype, order)
+    /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/lib/shape_base.py:873: VisibleDeprecationWarning: using a non-integer number instead of an integer will result in an error in the future
+    return c.reshape(shape_out)
+    ```
 
- ```test_rmg (test_rmg.TestRMG) ... /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/core/fromnumeric.py:225: VisibleDeprecationWarning: using a non-integer number instead of an integer     
-  will result in an error in the future
-   return reshape(newshape, order=order)
- /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/core/numeric.py:190: VisibleDeprecationWarning: using a non-integer number instead of an integer will result in an error in the future
-   a = empty(shape, dtype, order)
- /home/liyq/anaconda2/lib/python2.7/site-packages/numpy/lib/shape_base.py:873: VisibleDeprecationWarning: using a non-integer number instead of an integer will result in an error in the future
-   return c.reshape(shape_out)```
-
-  * You are receiving these warnings are because you are using a new version of one of the python modules. These are warning and not errors, and they will not affect the results you get using the Broadband Platform. We will expect to change the Broadband software to eliminate these warnings in the next Broadband release.
+    You are receiving these warnings are because you are using a new version of one of the Python modules. These are warning and not errors, and they will not affect the results you get using the Broadband Platform. We will expect to change the Broadband software to eliminate these warnings in the next Broadband release.
