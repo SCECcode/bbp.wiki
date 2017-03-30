@@ -25,4 +25,10 @@ All simulations must include a module that creates synthetic seismograms. In som
 
 #### Post-processing Modules
 
-A spectral response post-processing module is automatically run after the seismogram synthesis is completed and the optional site response module. Additionally, users may select an optional goodness-of-fit (GoF) utility module to run at the conclusion of the simulation. The Broadband Platform currently supports both the GP and SDSU GoF modules and the users can select to run one, or both (or none) of these modules.
+A spectral response post-processing module is automatically run after the seismogram synthesis and the optional site response module are completed. For validation simulations, where simulated seismograms are compared against recorded data, users may select an optional goodness-of-fit (GoF) utility module to run at the conclusion of the simulation. The Broadband Platform currently supports both the GP and SDSU GoF modules and the users can select to run one, or both (or none) of these modules. Additionally, in validation simulations, users may also select to calculate the following optional metrics:
+
+* RZZ2015 Metrics
+* Fourier Amplitude Spectrum (FAS)
+* Afshari and Stewart 2016 GMPE
+* RotD100
+* Anderson GoF 2004
