@@ -1,8 +1,20 @@
-### Broadband Platform 17.2.0
+### Broadband Platform 17.3.0
 
-This full release of the Broadband Platform includes the following features and bug fixes. Here is a summary of the Trac items describing what was added and modified in this release of the Broadband Platform:
+This full release of the Broadband Platform includes the following features and bug fixes. Below is a summary of the improvements and modifications includes in this release of the Broadband Platform.
 
-* TBA
+#### Method Updates
+
+#### General Improvements
+
+#### Cluster Improvements
+
+* bbp_hpcc_validation.py and bbp_hpcc_scenario.py include option for user to override default walltime. This allows users to specify a short walltime if they know a job will run quickly, allowing the job to be potentially quickly scheduled by PBS.
+
+* Added a '-s' option to both bbp_hpcc_validation.py and bbp_hpcc_scenario.py to enable the use of the site response module. Currently only the GP site response module is supported (it is used for all methods).
+
+* Several modifications to the cluster scripts to enable multi-segment ruptures to be simulated. Added a '--segment' option to specify the segment number, a '--variation' option to enable the use of different sets of random seeds in the cluster. Also added a '--firstsegment' option to enable the scripts to find the first segment of a multi-segment run so that common seeds can be used for certain parameters across multiple segments (used by the GP method).
+
+* Cluster scripts now save metadata file on top-level simulation directory including all command-line options used to generate the cluster simulation. This is useful to track simulation parameters.
 
 ### Broadband Platform 16.5.0
 
