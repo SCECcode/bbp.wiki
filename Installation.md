@@ -45,4 +45,4 @@ export BBP_DATA_DIR=/home/sarah/bbp/bbp_data
 export PATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps:/home/sarah/bbp/bbp-17.3.0/bbp/utils/batch:$PATH
 ```
 
-After installing the Broadband Platform on their systems, users should confirm the code is built correctly by running Unit tests and then Acceptance tests before starting to use the code for research purposes.
+After installing the Broadband Platform on their systems, users should confirm the code is built correctly by [running Unit and Acceptance Tests](https://github.com/SCECcode/BBP/wiki/Running-Tests) before starting to use the code for research purposes.
