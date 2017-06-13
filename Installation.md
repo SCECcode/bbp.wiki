@@ -33,15 +33,15 @@ The easy installation script will create a number of other directories inside yo
 After asking the user about each of the 8 available regions, the easy install script will download and install of these regions. At the end of the installation process, the script will print a number of commands that should be inserted in the user's .bash_profile file. In the example above, you will see an output like:
 
 ```
-   => All Done!
+=> All Done!
 
-   Please add the following lines to your bash_profile:
+Please add the following lines to your bash_profile:
 
-   export BBP_DIR=/home/sarah/bbp/bbp-17.3.0/bbp
-   export BBP_GF_DIR=/home/sarah/bbp/bbp_gf
-   export BBP_VAL_DIR=/home/sarah/bbp/bbp_val
-   export PYTHONPATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps
-   export BBP_DATA_DIR=/home/sarah/bbp/bbp_data
-   export PATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps:/home/sarah/bbp/bbp-17.3.0/bbp/utils/batch:$PATH
+export BBP_DIR=/home/sarah/bbp/bbp-17.3.0/bbp
+export BBP_GF_DIR=/home/sarah/bbp/bbp_gf
+export BBP_VAL_DIR=/home/sarah/bbp/bbp_val
+export PYTHONPATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps
+export BBP_DATA_DIR=/home/sarah/bbp/bbp_data
+export PATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps:/home/sarah/bbp/bbp-17.3.0/bbp/utils/batch:$PATH
 ```
 
