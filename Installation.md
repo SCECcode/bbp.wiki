@@ -1,5 +1,18 @@
 Installing the Broadband Platform involves obtaining a copy of the code and building the required executables. You can either download the tar.gz platform from BBP's GitHub Releases page or check the code out of GitHub directly. Users can also obtain a Virtual Box Linux image with everything they need to run the Broadband Platform.
 
+### Software Dependencies
+
+The Broadband Platform has the following software dependencies:
+
+* Python v2.7.9+ with
+  * Matplotlib 1.4.3+
+  * NumPy 1.9.2+
+  * SciPy 0.14.1+
+  * Pyproj 1.9.2+
+* GNU compilers (gcc, gfortran) 4.5.1+
+
+Please make sure they are installed in your computer before you continue with the BBP installation process.
+
 ### Easy Installation
 
 To install the Broadband Platform on your computer using the easy installation script, please follow these steps:
