@@ -56,6 +56,7 @@ export BBP_VAL_DIR=/home/sarah/bbp/bbp_val
 export PYTHONPATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps
 export BBP_DATA_DIR=/home/sarah/bbp/bbp_data
 export PATH=/home/sarah/bbp/bbp-17.3.0/bbp/comps:/home/sarah/bbp/bbp-17.3.0/bbp/utils/batch:$PATH
+ulimit -s unlimited
 ```
 
 After installing the Broadband Platform on their systems, users should confirm the code is built correctly by [running Unit and Acceptance Tests](https://github.com/SCECcode/BBP/wiki/Running-Tests) before starting to use the code for research purposes.
