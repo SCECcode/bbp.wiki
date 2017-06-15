@@ -33,7 +33,23 @@ SEED = 2379646
 
 In the SRC file, lines starting with '#' are considered comments and are ignored by the Platform. The first few parameters are used to specify the event magnitude and describe the rupture. FAULT_LENGTH is used to specify the extent of the fault plane in the along strike direction, while FAULT_WIDTH specifies the dimension of the fault plane in the down dip direction. DEPTH_TO_TOP specifies how deep the fault plane is located (zero means a surface rupture). LAT_TOP_CENTER and LON_TOP_CENTER specify the location of the top center point of the fault plane. HYPO_ALONG_STK and HYPO_DOWN_DIP specify the hypocenter location within the fault plane, with the (0, 0) coordinate being the TOP_CENTER of the fault plane. Therefore, HYPO_ALONG_STK goes from -(FAULT_LENGTH / 2) to (FAULT_LENGTH / 2), with zero being the mid-point of the fault plane. HYPO_DOWN_DIP starts at zero (top of the plane) and goes down to FAULT_WIDTH. All distances should be provided in kilometers (km). STRIKE, RAKE, and DIP are used to describe the fault mechanism and should be provided in degrees.
 
+##### Strike and Rake
+
+As per Rob Graves, strike and rake are defined using Aki & Richards format:
+
+Stand over the fault, straddling it with one foot on each side of the fault, such that the hanging wall is on your right (under right foot) and the footwall is on the left (under left foot). Look towards the horizon, then
+
+* strike direction is the angle between North and the direction you are looking
+* slip direction is defined as the direction of motion of the hanging wall relative to the footwall
+* rake is the angle between the strike direction and the slip direction measured in the plane of the footwall
+
+If the fault has dip=90 (vertical), then simply choose one side to be the "hanging" wall and follow the same rules as above.
+
+##### Miscellaneous parameters
+
 In the second part of the file, where model-specific parameters are located, DWID and DLEN are used to provide the step interval (again, in kilometers) for the rupture creation. Smaller values will result in increased computation time. The SEED parameter enables randomization in the code (e.g. it allows different slip distributions to be generated). By using the same SEED parameter, users can generate reproducible results in the Broadband Platform.
+
+##### UCSB parameters
 
 Finally, the CORNER_FREQ parameter is only used by the UCSB method. This parameters specifies the frequency at which the Fourier Amplitude Spectrum (FAS) of the moment rate spectrum decays at a rate of ~ -2 from the flat part of the spectrum, in log log domain. There is a relationship between the corner frequency and the average stress drop, e.g. (Brune 1970 and 1971). For specific regions, the stress drop is a parameter and can be measured from regional seismicity. In practice, look at the regional seismicity, calculate stress drops. From these calculations one can choose the appropriate stress drop and compute the corner frequency from the actual moment, rupture area and chosen stress drop.
 
