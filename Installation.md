@@ -34,7 +34,7 @@ To install the Broadband Platform on your computer using the easy installation s
 
 * Delete the tar.gz file as it will not be needed anymore (optional)
 
-* Run the easy installation script located in the setup sub-directory
+* Run the easy installation script located in the setup sub-directory. For members of the SCEC community, please use your SCEC account to [log into our wiki](https://scec.usc.edu/it/Broadband_Easy_Install_v17.3.0) to download another installation script to install additional validation packages for the BBP with a larger number of events.
 
 ```
   $ cd bbp-17.3.0/setup
