@@ -10,6 +10,8 @@ To perform a simulation, a user selects a method, including optional modules. Cu
 * SONG
 * Irikura Recipe Method 1
 
+Our implementation is open-source and made available to users for the purposes of academic and technical research. We are not responsible for the usage of our codes for any other application.
+
 ### Modules
 
 The Broadband Platform consists of a series of modules. There are two main types of modules, science modules and utility modules. Science modules are those for which the platform has multiple implementations, provided by different coding research groups. Utility modules only have 1 implementation and are used by all simulations. A schematic of the available modules and their flow relationships is shown below in the following sections.
