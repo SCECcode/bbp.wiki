@@ -1,4 +1,4 @@
-Installing the Broadband Platform involves obtaining a copy of the code and building the required executables. You can either download the tar.gz platform from BBP's GitHub Releases page or check the code out of GitHub directly. Users can also obtain a Virtual Box Linux image with everything they need to run the Broadband Platform.
+Installing the Broadband Platform involves obtaining a copy of the code and building the required executables. You can either download the tar.gz platform from BBP's GitHub releases page or check the code out of GitHub directly. Users can also obtain a Virtual Box Linux image with everything they need to run the Broadband Platform.
 
 ### Software Dependencies
 
@@ -14,6 +14,8 @@ The Broadband Platform has the following software dependencies:
 Please make sure they are installed in your computer before you continue with the BBP installation process.
 
 ### Easy Installation
+
+Most users will want to use the easy installation procedure described below to install the Broadband Platform to their systems. We recommend that users that want to use the Broadband Platform download the tar.gz file available on GitHub's release page. For advanced users, who would like to make modifications to the BBP and contribute these modifications back to us, we recommend they clone our repository so that it is easier to track their changes to the software.
 
 To install the Broadband Platform on your computer using the easy installation script, please follow these steps:
 
