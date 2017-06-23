@@ -31,6 +31,32 @@ These messages do not indicate a failure of the unit test. At the end of this te
 
 All acceptance tests for the SDSU method will fail on Mac OS X due to the raytracing code in the SDSU method. This is a known issue and we hope to have this resolved in an upcoming version of the Broadband Platform.
 
+#### test_rmg
+
+The Song RMG module fails the unit test with a message similar to the one shown below. This is due to a newer version of Python/Numpy where array indexes need to be of type int. This issue has been already fixed in the dev branch and will be included in the next release of the Broadband Platform. Users having this problem can replace the bbp/comps/rmg.py file with the one available in the dev branch.
+
+```
+======================================================================
+ERROR: test_rmg (__main__.TestRMG)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./test_rmg.py", line 59, in test_rmg
+    rmg.run()
+  File "/home/song/proj/GM_Sim/SCEC_BBP/bbp_17.3.0/bbp-17.3.0/bbp/comps/rmg.py", line 1284, in run
+    self.gen_rup()
+  File "/home/song/proj/GM_Sim/SCEC_BBP/bbp_17.3.0/bbp-17.3.0/bbp/comps/rmg.py", line 994, in gen_rup
+    self.gen_dist()
+  File "/home/song/proj/GM_Sim/SCEC_BBP/bbp_17.3.0/bbp-17.3.0/bbp/comps/rmg.py", line 816, in gen_dist
+    (rup["nz1"], rup["nx1"]), order='F')
+  File "/usr/local/lib/python-2.7.13/lib/python2.7/site-packages/numpy/core/fromnumeric.py", line 232, in reshape
+    return _wrapfunc(a, 'reshape', newshape, order=order)
+  File "/usr/local/lib/python-2.7.13/lib/python2.7/site-packages/numpy/core/fromnumeric.py", line 67, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+  File "/usr/local/lib/python-2.7.13/lib/python2.7/site-packages/numpy/core/fromnumeric.py", line 47, in _wrapit
+    result = getattr(asarray(obj), method)(*args, **kwds)
+TypeError: 'float' object cannot be interpreted as an index
+```
+
 ### Runtime Warnings and Errors
 
 Below is a list of known issues in the current Broadband 16.5.0 release that can sometimes cause a simulation to fail.
