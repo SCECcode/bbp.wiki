@@ -118,9 +118,7 @@ You may then choose the method you would like to run:
 
 ### Logging
 
-During the run, log files will be produced in `logs/<simulation ID>/<simulation ID>.<module name>.log`.  If the platform fails, this is a good place to look to determine the error. Additionally, any fatal errors will be recorded in fatal_error.log.
-
-Metadata capturing all the executable calls is located in `tmpdata/<simulation ID>/metadata.txt` for careful tracing of exactly what was called. Both the log files and metadata can be useful if troubleshooting an issue.
+During the run, log files will be produced in `logs/<simulation ID>/<simulation ID>.<module name>.log`.  If the platform fails, this is a good place to look to determine the error. Additionally, any fatal errors will be recorded in fatal_error.log. This information can be useful if troubleshooting an issue.
 
 ### Data Products
 
