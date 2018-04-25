@@ -8,6 +8,12 @@ Users may calculate broadband seismograms for both historical earthquakes (valid
 
 The Broadband Platform software development is performed using modern software engineering practices, including version control, user documentation, acceptance tests, and formal releases, with the aim of accuracy, reliability, ease of installation and use.
 
+### Acknowledging your use of the Broadband Platform Software
+The primary reference for the Broadband Platform software system (v15.3.0 and later) is:
+
+* Maechling, P. J., F. Silva, S. Callaghan, and T. H. Jordan (2015). SCEC Broadband Platform: System Architecture and Software Implementation, Seismol. Res. Lett., 86, no. 1, doi: 10.1785/0220140125.
+
+
 ### Broadband Platform Diagram
 
 ![BBP Diagram used in SRL cover](http://scec.usc.edu/scecwiki/images/0/0e/SRL_Cover_v8.png)
