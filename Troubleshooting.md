@@ -4,6 +4,27 @@ If you experience trouble building the platform or successfully running test and
 
 The instruction for installing Broadband Platform are listed in Section 1: "Installing the Second-Generation Broadband Platform" of the User guide. If after following all steps listed in the Broadband Platform Installation page the build fails, check if the failure is listed in this section and try the solution to fix the issue you are facing.
 
+#### hfsims
+
+Recent versions of gfortran (e.g. version 8.1.1) will stop with an error while compiling the hb_high_v5.4.1.f file with a message similar to this:
+
+```
+  Error: Actual argument contains too few elements for dummy argument ‘ace’ (1/30000) at (1) hb_high_v5.4.3.f:1367:19:
+```
+
+This problem is solved by adding the flag '-std=legacy' to the makefile located in bbp/src/gp/StochSim/V5.4 so that it reads:
+
+```
+  FFLAGS = ${UFLAGS} -ffixed-line-length-132 -std=legacy
+```
+
+Then, in the src directory, users can type:
+
+```
+  $ make clean
+  $ make
+```
+
 ### Unit/Acceptance Test Warnings and Errors
 
 Unit and Acceptance tests are provided to verify the Broadband platform and it's supporting modules built by the user are functioning as designed. Under certain circumstances, some of these test might fail or print a warning message. While some of these failures might indicate serious problems that will have to be addressed before the platform can used, it is acceptable to ignore some of the warnings. This section lists some issues and their solutions.
