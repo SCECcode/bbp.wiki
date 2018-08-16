@@ -46,9 +46,25 @@ In certain environments, the test_gof unit test will display a series of warning
 
 These messages do not indicate a failure of the unit test. At the end of this test you will still see the "ok" status, indicating that the test was successful.
 
+#### test_gensrf
+
+In some configurations, some tests will print warning messages similar to the one below (for test_gensrf). We have observed this with older NumPy/SciPy/Matplotlib Python package versions. Updating these three packages will often make them go away (for example, they do not appear with NumPy 1.14.5, SciPy 1.1.0, Matplotlib 2.2.2).
+
+```
+ test_gensrf (test_genslip.TestGenslip) ... /usr/lib64/python2.7/site-packages/numpy/ma/core.py:6442: MaskedArrayFutureWarning: In the future the default for ma.maximum.reduce will be axis=0, not the current None, to match np.maximum.reduce. Explicitly pass 0 or None to silence this warning.
+  return self.reduce(a)
+ /usr/lib64/python2.7/site-packages/numpy/ma/core.py:6442: MaskedArrayFutureWarning: In the future the default for ma.minimum.reduce will be axis=0, not the current None, to match np.minimum.reduce. Explicitly pass 0 or None to silence this warning.
+  return self.reduce(a)
+ /usr/lib64/python2.7/site-packages/matplotlib/collections.py:650: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  if self._edgecolors_original != str('face'):
+ /usr/lib64/python2.7/site-packages/matplotlib/collections.py:590: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  if self._edgecolors == str('face'):
+```
+
+These messages do not indicate a failure of the unit test. At the end of this test you will still see the "ok" status, indicating that the test was successful.
+
 #### test_user-SDSU
 #### test_valid-northridge-SDSU
-#### test_valid-northridge-SDSU_seis
 
 All acceptance tests for the SDSU method will fail on Mac OS X due to the raytracing code in the SDSU method. This is a known issue and we hope to have this resolved in an upcoming version of the Broadband Platform.
 
