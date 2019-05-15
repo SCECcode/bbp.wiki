@@ -14,9 +14,9 @@ The 'plot_velocity_model.py' tool included in the 'utils/misc' directory can be 
 
 The Broadband Platform includes 4 methods that are able to run simulations containing a rupture composed of multiple planes or segments. The SONG and Irikura Recipe Method 1 methods are able to read multiple simple source description (SRC) files, each containing information about one rupture segment, and create a multi-segment, version 2.0 SRF file that can be used by other modules in the Broadband Platform to compute synthetic seismograms. When running a multi-segment validation event with these two methods, users do not need to do anything different than what they do for single segment events.
 
-The GP and SDSU methods are also able to calculate ground motions for multi-segment ruptures. However, at this time, this is done one segment at a a time. Users will need to run each segment separately and then merge the results of all segments into a multi-segment simulation. This is done with two merge scripts available in 'utils/misc', merge_multisegment_validation.py, and merge_multisegment_scenario.py.
+The GP and SDSU methods are also able to calculate ground motions for multi-segment ruptures. However, at this time, this is done one segment at a time. Users will need to run each segment separately and then merge the results of all segments into a multi-segment simulation. This is done with two merge scripts available in 'utils/misc', merge_multisegment_validation.py and merge_multisegment_scenario.py.
 
-Users can use the '--help' flag to see the command-line options in more detail, but, basically, users will need to provide a list of the simulation IDs of each of the individual segments so the script will read the data and combine the results. For example, in the 1992 Landers earthquake model with 3 separate segments, users will first need to run the Broadband Platform 3 times for each of the segments -- with multi-segment validation packages the Platform will ask the user which segment the user wants to use. Then, results can be merged with the following command:
+Users can use the '--help' flag to see the command-line options in more detail but, basically, users will need to provide a list of the simulation IDs of each of the individual segments so the script will read the data and combine the results. For example, in the 1992 Landers earthquake model with 3 separate segments, users will first need to run the Broadband Platform 3 times (once for each of the segments). With multi-segment validation packages the Platform will ask the user which segment the user wants to use. Then, results can be merged with the following command:
 
 ```
  $ merge_multisegment_validation.py --sim-id 104 --event LandersMS 101 102 103
@@ -26,9 +26,9 @@ In the example above, we assume that Landers segments 1, 2, and 3 were calculate
 
 ### Cluter scripts
 
-The 'bbp_hpcc_validation.py' and 'bbp_hpcc_scenario.py' tools are used to run Broadband Platform validation and scenario simulations on the USC's HPC cluster. The scripts are specific to USC's cluster and use the Slurm job scheduler and file systems specific to it. It is our hope that users can adapt these scripts without too much effort to work on other computing environments.
+The 'bbp_hpcc_validation.py' and 'bbp_hpcc_scenario.py' tools, available in 'utils/batch' are used to run Broadband Platform validation and scenario simulations on the USC's HPC cluster. The scripts are specific to the USC cluster and use the Slurm job scheduler and file systems specific to it. It is our hope that users can adapt these scripts without too much effort to work on other computing environments.
 
-Each script includes several command-line options that allow users to customize their simulations, but basically for validation simulations, users will need to specify a simulation method, the validation event, the number of realizations (or simulation variations) to run, whether to use the site response module or not, a simulation directory, certain randomization parameters, and an e-mail address so the user is notified when the job starts and finishes. For example:
+Each script includes several command-line options that allow users to customize their simulations but, basically, for validation simulations, users will need to specify a simulation method, the validation event, the number of realizations (or simulation variations) to run, whether to use the site response module or not, a simulation directory, certain randomization parameters, and an e-mail address so the user is notified when the job starts and finishes. For example:
 
 ```
  $ bbp_hpcc_validation.py -s -c gp -e tottori -n 50 --email <user_email> --no-hypo-rand -d gp-tottori-50r
@@ -69,11 +69,11 @@ In the output above, the 50 realizations in 'gp-nr-50r' are ranked from best to 
 
 ### Multi-segment cluster runs
 
-Multi-segment simulations outside of the cluster environment were described above. For cluster simulations, the same validation and scenario cluster scripts used for single-segment cluster simulations can also be used to run multi-segment runs. Multi-segment simulations include multiple source description (SRC) files, one for each rupture segment. At this time, on the Broadband Platform, there are two methodologies for calculating seismograms from multi-segment ruptures.
+Multi-segment simulations outside of the cluster environment were described above. For cluster simulations, the same validation and scenario cluster scripts used for single-segment cluster simulations can also be used to run multi-segment runs. Multi-segment simulations include multiple source description (SRC) files, one for each rupture segment. At this time on the Broadband Platform, there are two methodologies for calculating seismograms from multi-segment ruptures.
 
 #### SONG and Irikura Recipe Method 1
 
-The SONG and Irikura Recipe Method 1 methods compute a version 2.0 SRF file containing data from all SRC files (basically the version 2.0 SRF file contains all segments of the rupture together in the same file). When simulations complete, they contain the final result of all segments combined. Nothing else is needed. For these two methods, please use the same cluster scripts listed above, without any changes to the usage.
+The SONG and Irikura Recipe Method 1 methods compute a single version 2.0 extended rupture SRF file containing data from all SRC files. When simulations complete, they contain the final result of all segments combined, and nothing else is needed. For these two methods, please use the same cluster scripts listed above, without any changes to the usage.
 
 #### Other simulation methods
 
@@ -103,7 +103,7 @@ For each of the 50 realizations, the command above will merge the synthetic seis
 
 ### Convergence
 
-The 'bbp_converge.py' tool included in the 'utils/batch' directory can be used with the other cluster utilities to generate a summary showing how many realizations are required for a certain method to converge. It can be useful to estimate how many simulations (realizations) need to be used for each specific simulation method. The 'input_directory' is the same top-level directory used by the cluster scripts to generate the simulations, and the 'method' parameter should be the simulation method used for the simulations (e.g. gp, sdsu, etc) and is used only for the plot title.
+The 'bbp_converge.py' tool included in the 'utils/batch' directory can be used with the other cluster utilities to generate a summary showing how many realizations are required for a certain method to converge. This can be useful for estimating how many simulations (realizations) need to be used for each specific simulation method. The 'input_directory' is the same top-level directory used by the cluster scripts to generate the simulations (specified with the '-d' flag), and the 'method' parameter should be the simulation method used for the simulations (e.g. gp, sdsu, etc) and is used only for the plot title.
 
 ```
  $ bbp_converge.py --ns 1000 -i <input_directory> -o <output_plot_file.png> -c <method>
