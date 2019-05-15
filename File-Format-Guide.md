@@ -160,8 +160,6 @@ Currently available 1D velocity models are:
 
 #### LA Basin
 
-[Velocity Profile for LA Basin](https://scec.usc.edu/scecpedia/File:Labasin500.png)
-
 ```
 15
   0.010000   1.500000   0.425000   2.000000      42.50      21.25
@@ -180,6 +178,8 @@ Currently available 1D velocity models are:
  13.000000   6.800000   3.800000   3.000000     380.00     190.00
 999.000000   7.800000   4.500000   3.300000     450.00     225.00
 ```
+
+[[/images/labasin500.png|Velocity Profile for LA Basin]]
 
 #### Mojave
 
