@@ -183,8 +183,6 @@ Currently available 1D velocity models are:
 
 #### Mojave
 
-[Velocity Profile for the Mojave Region](https://scec.usc.edu/scecpedia/File:Mojave500.png)
-
 ```
 16
   0.010000   1.600000   0.425000   2.000000      42.50      21.25
@@ -205,9 +203,9 @@ Currently available 1D velocity models are:
 999.000000   7.800000   4.500000   3.200000     450.00     225.00
 ```
 
-#### Northern California
+[[/images/mojave500.png|Velocity Profile for the Mojave Region]]
 
-[Velocity Profile for Northern California](https://scec.usc.edu/scecpedia/File:Nocal500.png)
+#### Northern California
 
 ```
 15
@@ -228,9 +226,9 @@ Currently available 1D velocity models are:
 999.000000   7.800000   4.400000   3.300000     440.00     220.00
 ```
 
-#### Central California
+[[/images/nocal500.png|Velocity Profile for Northern California]]
 
-[Velocity Profile for Central California](https://scec.usc.edu/scecpedia/File:Centralcal500.png)
+#### Central California
 
 ```
 15
@@ -251,9 +249,9 @@ Currently available 1D velocity models are:
 999.000000   7.600000   4.300000   3.300000     430.00     215.00
 ```
 
-#### Eastern United States
+[[/images/centralcal500.png|Velocity Profile for Central California]]
 
-[Velocity Profile for the Eastern United States](https://scec.usc.edu/scecpedia/File:Ceus1000.png)
+#### Eastern United States
 
 ```
 23
@@ -282,9 +280,9 @@ Currently available 1D velocity models are:
    999.0000     8.4300     4.8700     3.5193    2900.00    2900.00
 ```
 
-#### Eastern Canada
+[[/images/ceus1000.png|Velocity Profile for the Eastern United States]]
 
-[Velocity Profile for Eastern Canada](https://scec.usc.edu/scecpedia/File:Canada1000.png)
+#### Eastern Canada
 
 ```
 24
@@ -314,9 +312,9 @@ Currently available 1D velocity models are:
    999.0000     8.4300     4.8700     3.5193    2900.00    2900.00
 ```
 
-#### Central Japan
+[[/images/canada1000.png|Velocity Profile for Eastern Canada]]
 
-[Velocity Profile for Central Japan](https://scec.usc.edu/scecpedia/File:Centraljapan500.png)
+#### Central Japan
 
 ```
 11
@@ -333,9 +331,9 @@ Currently available 1D velocity models are:
 999.000000   7.800000   4.500000   3.300000     450.00     225.00
 ```
 
-#### Western Japan
+[[/images/centraljapan500.png|Velocity Profile for Central Japan]]
 
-[Velocity Profile for Western Japan](https://scec.usc.edu/scecpedia/File:Westernjapan500.png)
+#### Western Japan
 
 ```
 9
@@ -349,6 +347,8 @@ Currently available 1D velocity models are:
  14.630000   6.500000   3.800000   3.000000     380.00     190.00
 999.000000   7.800000   4.500000   3.300000     450.00     225.00
 ```
+
+[[/images/westernjapan500.png|Velocity Profile for Western Japan]]
 
 ### Broadband Platform Workflow Description (XML) File
 
