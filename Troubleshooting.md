@@ -46,19 +46,20 @@ In certain environments, the test_gof unit test will display a series of warning
 
 These messages do not indicate a failure of the unit test. At the end of this test you will still see the "ok" status, indicating that the test was successful.
 
-#### test_gensrf
+#### test_genslip
 
-In some configurations, some tests will print warning messages similar to the one below (for test_gensrf). We have observed this with older NumPy/SciPy/Matplotlib Python package versions. Updating these three packages will often make them go away (for example, they do not appear with NumPy 1.14.5, SciPy 1.1.0, Matplotlib 2.2.2).
+In some configurations, some tests will print warning messages similar to the one below (for test_genslip). We have observed this with older combinations of NumPy/SciPy/Matplotlib Python package versions. Updating these three packages will often make them go away (for example, they do not appear with NumPy 1.14.5, SciPy 1.1.0, Matplotlib 2.2.2).
 
 ```
- test_gensrf (test_genslip.TestGenslip) ... /usr/lib64/python2.7/site-packages/numpy/ma/core.py:6442: MaskedArrayFutureWarning: In the future the default for ma.maximum.reduce will be axis=0, not the current None, to match np.maximum.reduce. Explicitly pass 0 or None to silence this warning.
-  return self.reduce(a)
+ test_genslip (test_genslip.TestGenslip) ... /usr/lib64/python2.7/site-packages/numpy/ma/core.py:6442: MaskedArrayFutureWarning: In the future the default for ma.maximum.reduce will be axis=0, not the current None, to match np.maximum.reduce. Explicitly pass 0 or None to silence this warning.
+ return self.reduce(a)
  /usr/lib64/python2.7/site-packages/numpy/ma/core.py:6442: MaskedArrayFutureWarning: In the future the default for ma.minimum.reduce will be axis=0, not the current None, to match np.minimum.reduce. Explicitly pass 0 or None to silence this warning.
-  return self.reduce(a)
+ return self.reduce(a)
  /usr/lib64/python2.7/site-packages/matplotlib/collections.py:650: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
-  if self._edgecolors_original != str('face'):
+ if self._edgecolors_original != str('face'):
  /usr/lib64/python2.7/site-packages/matplotlib/collections.py:590: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
-  if self._edgecolors == str('face'):
+ if self._edgecolors == str('face'):
+ ok
 ```
 
 These messages do not indicate a failure of the unit test. At the end of this test you will still see the "ok" status, indicating that the test was successful.
@@ -104,7 +105,7 @@ The current version of SDSU's BBToolbox code can sometimes fail with an exit cod
 
 ```
  *** Welcome to the Broad-Band Toolbox (v1.6) ***
- 
+
  Initialising the code, please type input filename ...
  rl=          131
  rl=          131
@@ -124,7 +125,7 @@ The current version of SDSU's BBToolbox code can sometimes fail with an exit cod
  Completed radius = 90
  Completed radius = 100
  Completed radius = 110
- wavefront done 
+ wavefront done
  Starting slug3d: by J. Vidale, 1988, UCSC
  Starting punch: by J. Hole, 1993, UBC-Stanford
  -- travel-times written to :time3d_S.out
