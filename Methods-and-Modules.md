@@ -4,13 +4,13 @@ The Broadband Platform is open-source software that is made available under the 
 
 To perform a simulation, a user selects a method, including optional modules. Currently, the Broadband Platform supports the following below. More detailed, per-method documentation is available by clicking on each of the methods below:
 
-* [Graves & Pitarka (GP)](https://scec.usc.edu/scecpedia/File:BBP-GP-2019-04-02.pdf)
-* [SDSU](https://scec.usc.edu/scecpedia/File:BBP-SDSU_2019-04-02.pdf)
-* [UCSB](https://scec.usc.edu/scecpedia/File:BBP-UCSB-2019-04-09.pdf)
-* [EXSIM](https://scec.usc.edu/scecpedia/File:BBP-ExSIM-2019-04-09.pdf)
-* [SONG](https://scec.usc.edu/scecpedia/File:BBP-Song-2019-04-03.pdf)
-* [Irikura Recipe Method 1](https://scec.usc.edu/scecpedia/File:BBP-Irikura_Recipe_Method_1-2019-04-03.pdf)
-* [Irikura Recipe Method 2](https://scec.usc.edu/scecpedia/File:BBP-Irikura_Recipe_Method2-2019-04-11.pdf)
+* [Graves & Pitarka (GP)](pdfs/BBP-GP-2019-04-02.pdf)
+* [SDSU](pdfs/BBP-SDSU_2019-04-02.pdf)
+* [UCSB](pdfs/BBP-UCSB-2019-04-09.pdf)
+* [EXSIM](pdfs/BBP-ExSIM-2019-04-09.pdf)
+* [SONG](pdfs/BBP-Song-2019-04-03.pdf)
+* [Irikura Recipe Method 1](pdfs/BBP-Irikura_Recipe_Method_1-2019-04-03.pdf)
+* [Irikura Recipe Method 2](pdfs/BBP-Irikura_Recipe_Method_2-2019-04-11.pdf)
 * Composite Source Model (CSM - Under development)
 
 ### Modules
