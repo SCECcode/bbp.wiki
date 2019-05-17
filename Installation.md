@@ -61,7 +61,7 @@ Either way, after one of the steps above users should have the Broadband Platfor
 
 The easy installation script will create a number of other directories inside your top-level bbp directory (/home/sarah/bbp). It will compile the codes in the BBP source distribution, and it will then ask the user which BBP packages should be installed. Each package contains a region (e.g. LA Basin, Northern California, etc). The user should select 1 (Yes) to install the package, or 2 (No) to skip it. Please note that the LA Basin region is required for running the Unit and Acceptance tests provided with the Broadband Platform.
 
-After asking the user about each of the 6 available regions, the easy install script will download and install of these regions. At the end of the installation process, the script will print a number of commands that should be inserted in the user's .bash_profile file. In the example above, you will see an output like:
+After asking the user about each of the 6 available regions, the easy install script will download and install of these regions. This process can take a while (possibly several hours) when users select several simulation regions. At the end of the installation process, the script will print a number of commands that should be inserted in the user's .bash_profile file. In the example above, you will see an output like:
 
 ```
 => All Done!

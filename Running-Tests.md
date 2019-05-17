@@ -10,10 +10,10 @@ In order to run the unit tests, users should go to the tests directory and type:
  $ cd /home/sarah/bbp/19.4.0/bbp/tests
 ```
 
-We recommend you run the Unit and Acceptance tests in the background using the following command. On a Linux of Mac computer type:
+We recommend you run the Unit and Acceptance tests in the background using a command like:
 
 ```
- nohup ./UnitTests.py > tests.log 2>&1 &
+ nohup ./UnitTests.py > $BBP_DATA_DIR/tests.log 2>&1 &
 ```
 
 This will output stdout to a file called tests.log. The UnitTests also produce a log file in the BBP_DATA_DIR with additional details about each method tested. Examine the tests.log file to determine whether the tests complete successfully. When they do you should see a message like the following:
@@ -37,8 +37,8 @@ This reduces the available number of ground motion methods that can be run on th
 Once the unit tests all pass, proceed to the acceptance tests. If there are any failure or errors while running the unit tests, consult the Troubleshooting section at the end of this user guide for know issues and their solutions. Unit test results on a Mac look like this:
 
 ```
- $ nohup ./UnitTests.py > tests.log 2>&1 &
- $ more tests.log
+ $ nohup ./UnitTests.py > $BBP_DATA_DIR/tests.log 2>&1 &
+ $ more $BBP_DATA_DIR/tests.log
  test_runprog (test_bband_utils.TestBBandUtils) ... ok
  test_runprog2 (test_bband_utils.TestBBandUtils) ... ok
  test_runprog3 (test_bband_utils.TestBBandUtils) ... ok
@@ -90,10 +90,10 @@ Make sure the unit tests pass before moving on to the acceptance tests. To run t
  $ cd /home/sarah/bbp/19.4.0/bbp/tests
 ```
 
-To run the acceptance tests in a terminal background process, on a Linux computer, the following command will run the tests as a background process, and redirect stderr and stdout to a "tests.log" file.
+To run the acceptance tests in a terminal background process, on a Linux computer, the following command will run the tests as a background process, and redirect stderr and stdout to a "accept_tests.log" file.
 
 ```
- $ nohup ./AcceptTests.py > tests.log 2>&1 &
+ $ nohup ./AcceptTests.py > $BBP_DATA_DIR/accept_tests.log 2>&1 &
 ```
 
 You can run the Acceptance tests directly in a terminal window, but you must keep the terminal window open until all tests complete.
@@ -109,7 +109,7 @@ When they're complete, the console will either print "ok" or how many tests fail
 Here is an example output from the tests.log file created by running this command line above.
 
 ```
--bash-4.1$ more tests.log
+-bash-4.1$ more $BBP_DATA_DIR/accept_tests.log
  nohup: ignoring
  ==> Number of tests to run: 14
  test_user-EXSIM (__main__.BBPAcceptanceTests) ... ok
