@@ -68,11 +68,11 @@ Plots showing calculated data (in red) along with observation data (in black). T
 
 #### PSA Comparison Plots
 
-[[/images/NR_2032-LBR_rotd50.png|RotD50 Comparison]]
+[[/images/NR_10000000_2032-LBR_rotd50.png|RotD50 Comparison]]
 
 #### Goodness-of-Fit Plot
 
-[[/images/gof-NR-10000000_r0-120-rd50.png|GoF Plot]]-rd50.png)
+[[/images/gof-NR-10000000_r0-120-rd50.png|GoF Plot]]
 
 #### Map Goodness-of-Fit Plot
 
