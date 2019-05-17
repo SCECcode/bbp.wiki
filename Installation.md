@@ -27,7 +27,11 @@ To install the Broadband Platform on your computer using the easy installation s
   $ cd /home/sarah/bbp
 ```
 
-* Download the .tar.gz file from GitHub into the recently-created directory
+Then, users can use one of the two method below to obtain a copy of the Broadband Platform software distribution:
+
+#### Downloading the tar file from GitHub
+
+* Download the .tar.gz file from GitHub's releases page into the recently-created directory
 * Uncompress the downloaded file
 
 ```
@@ -36,11 +40,21 @@ To install the Broadband Platform on your computer using the easy installation s
 
 * Delete the tar.gz file as it will not be needed anymore (optional)
 
+#### Cloning the Broadband repository from GitHub
+
+Users can clone the Broadband repository using the following command:
+
+```
+ $ git clone https://github.com/SCECcode/bbp.git bbp-19.4.0
+```
+
+Now that users have the Broadband Platform source distribution downloaded into their computers, the next steps are:
+
 * Run the easy installation script located in the setup sub-directory.
 
 ```
   $ cd bbp-19.4.0/setup
-  $ ./easy_install_bbp_19.4.sh
+  $ ./easy_install_bbp_19.4.0.sh
 ```
 
 The easy installation script will create a number of other directories inside your top-level bbp directory (/home/sarah/bbp). It will compile the codes in the BBP source distribution, and it will then ask the user which BBP packages should be installed. Each package contains a region (e.g. LA Basin, Northern California, etc). The user should select 1 (Yes) to install the package, or 2 (No) to skip it. Please note that the LA Basin region is required for running the Unit and Acceptance tests provided with the Broadband Platform.
