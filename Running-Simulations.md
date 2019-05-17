@@ -231,11 +231,11 @@ In that directory you will find:
 * Plots comparing simulated and observed RotD50 response spectra (`Northridge_<simulation ID>_<station>_rotd50.png`)
 * Overall RotD50 goodness-of-fit plots (`gof-Northridge-<simulation ID>_r0-120-rd50.png`)
 
-#### Sample Northridge Validation simulation, custom stations
+#### Sample Northridge Validation simulation, custom station list
 
 Validation runs can take a long time. The time needed to generate each low-frequency seismogram will generally increase with the magnitude of the event, taking more than 1 hour per station for earthquakes with Mw > 7.2. Sometimes you might want to run with a reduced station list so the simulation will run faster.
 
-Copy the station list from `$BBP_DIR/doc/examples/northridge_3_stations` into the run directory, which should be `$BBP_DATA_DIR/run`. Take a look at the format of the station file:
+Copy the station list from `$BBP_DIR/../doc/examples/northridge_3_stations` into the run directory, which should be `$BBP_DATA_DIR/run`. Take a look at the format of the station file:
 
 ```
  $ more nr_custom_3_stations.stl
