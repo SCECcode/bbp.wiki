@@ -64,23 +64,23 @@ Validation simulations can be used to calculate seismograms from historical even
 
 Plots showing calculated data (in red) along with observation data (in black). The two bottom plots show a comparison of the arias duration between simulations and recorded data.
 
-![Seismogram Comparison](http://scec.usc.edu/scecwiki/images/b/b0/NR_10000000_2001-SCE_overlay.png)
+[[/images/NR_10000000_2001-SCE_overlay.png|Seismogram Comparison]]
 
 #### PSA Comparison Plots
 
-![RotD50 Comparison](http://scec.usc.edu/scecwiki/images/0/00/NR_2032-LBR_rotd50.png)
+[[/images/NR_2032-LBR_rotd50.png|RotD50 Comparison]]
 
 #### Goodness-of-Fit Plot
 
-![GoF Plot](http://scec.usc.edu/scecwiki/images/8/82/Gof-NR-10000000_r0-120-rd50.png)
+[[/images/gof-NR-10000000_r0-120-rd50.png|GoF Plot]]-rd50.png)
 
 #### Map Goodness-of-Fit Plot
 
-![Map GoF Plot](http://scec.usc.edu/scecwiki/images/b/b3/Gof-map-NR-10000000-rotd50.png)
+[[/images/gof-map-NR-10000000-rotd50.png|Map GoF Plot]]
 
 #### Distance Goodness-of-Fit Plot
 
-![Distance GoF Plot](http://scec.usc.edu/scecwiki/images/8/81/Gof-dist-log-NR-10000000-rotd50.png)
+[[/images/gof-dist-log-NR-10000000-rotd50.png|Distance GoF Plot]]
 
 #### Anderson GOF
 
