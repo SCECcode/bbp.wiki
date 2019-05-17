@@ -31,6 +31,8 @@ Then, users can use one of the two method below to obtain a copy of the Broadban
 
 #### Downloading the tar file from GitHub
 
+As mentioned above, one option to obtain the Broadband Platform source distribution is to download a release 'tar.gz' or 'zip' file directly from GitHub's releases page.
+
 * Download the .tar.gz file from GitHub's releases page into the recently-created directory
 * Uncompress the downloaded file
 
@@ -42,13 +44,13 @@ Then, users can use one of the two method below to obtain a copy of the Broadban
 
 #### Cloning the Broadband repository from GitHub
 
-Users can clone the Broadband repository using the following command:
+Another option is for users to clone the Broadband repository from GitHub using the following command:
 
 ```
  $ git clone https://github.com/SCECcode/bbp.git bbp-19.4.0
 ```
 
-Now that users have the Broadband Platform source distribution downloaded into their computers, the next steps are:
+Either way, after one of the steps above users should have the Broadband Platform source distribution downloaded into their computers. Then, the next steps are:
 
 * Run the easy installation script located in the setup sub-directory.
 
