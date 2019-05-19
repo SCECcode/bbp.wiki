@@ -381,11 +381,11 @@ You will see a list of station list files that you have in your run directory. F
  Do you want to calculate additional metrics (y/n)? n
 ```
 
-Again, when the run completes, in about 15 minutes, you can find results in the output directory. You'll notice far fewer files, as only 3 stations were used instead of 40. The goodness-of-fit plots won't look very good - more stations are really needed to get an accurate plot. In the `$BBP_DIR/doc/examples/northridge_3_stations/results` directory you will find pre-calculated results for a few of the methods (GP and UCSB). You should obtain results equivalent to those.
+Again, when the run completes, in about 30-45 minutes, you can find results in the output directory. You'll notice far fewer files, as only 3 stations were used instead of 40. The goodness-of-fit plots won't look very good - more stations are really needed to get an accurate plot. In the `$BBP_DIR/../doc/examples/northridge_3_stations/results` directory you will find pre-calculated results for a few of the methods (GP and UCSB). You should obtain results equivalent to those.
 
 #### Sample User-defined Southern California simulation with source description
 
-Next let's try running a user-defined event. Copy the files `$BBP_DIR/examples/scenario_1_station/nr_one_stat.stl` and `$BBP_DIR/examples/scenario_1_station/user_eq.src` to the `$BBP_DATA_DIR/run` directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
+Next let's try running a user-defined event. Copy the files `$BBP_DIR/../doc/examples/scenario_1_station/nr_one_stat.stl` and `$BBP_DIR/../doc/examples/scenario_1_station/user_eq.src` to the `$BBP_DATA_DIR/run` directory. user_eq.src is a simple source description. Its format is outlined in [File Formats](https://github.com/SCECcode/BBP/wiki/File-Format-Guide).
 
 ```
  $ run_bbp.py
@@ -520,11 +520,11 @@ This simulation should take about 60-90 minutes, once it completes, the platform
  You can find results in $BBP_DATA_DIR/outdata/<simulation ID>
 ```
 
-We will now inspect the results. The html file is helpful to display all the results in an organized way. There should be a goodness-of-fit plot, a station map plot, and a rupture plot showing the slip distribution, followed by per-station results with acceleration and velocity seismograms and other comparison plots. Please take a look at the goodness-of-fit plot. It should be similar to the one available in the `$BBP_DIR/doc/examples/chino_hills_larger_mag/results` directory for the default 5.39 magnitude used in Chino Hills, and also shown below:
+We will now inspect the results. The html file is helpful to display all the results in an organized way. There should be a goodness-of-fit plot, a station map plot, and a rupture plot showing the slip distribution, followed by per-station results with acceleration and velocity seismograms and other comparison plots. Please take a look at the goodness-of-fit plot. It should be similar to the one available in the `$BBP_DIR/../doc/examples/chino_hills_larger_mag/results` directory for the default 5.39 magnitude used in Chino Hills, and also shown below:
 
 [[/images/gof-CHINOH-6917077_r0-180-rd50.png|Goodness-of-Fit Plot for Mag 5.39 Chino Hills event]]
 
-As an exercise (and for no scientific purpose whatsoever), we will modify the magnitude used for Chino Hills and see what happens to the results. We will increase the magnitude from 5.39 to 5.60. There is already a simple source description file with this modification in the `$BBP_DIR/doc/examples/chino_hills_larger_mag` directory:
+As an exercise (and for no scientific purpose whatsoever), we will modify the magnitude used for Chino Hills and see what happens to the results. We will increase the magnitude from 5.39 to 5.60. There is already a simple source description file with this modification in the `$BBP_DIR/../doc/examples/chino_hills_larger_mag` directory:
 
 ```
 $ more chino-hills-5_60-mag.src
@@ -554,7 +554,7 @@ DLEN = 0.1
 SEED = 2379646
 ```
 
-Please note the modification at the top, where magnitude was increased from 5.39 to 5.60 (lines starting with '#' are for comments). Copy the updated source description file from `$BBP_DIR/doc/examples/chino_hills_larger_mag` into the run directory, which should be `$BBP_DATA_DIR/run`. Then, run the Broadband Platform in 'expert mode' so that we can select the custom source description file and proceed to select a Chino Hills validation event:
+Please note the modification at the top, where magnitude was increased from 5.39 to 5.60 (lines starting with '#' are for comments). Copy the updated source description file from `$BBP_DIR/../doc/examples/chino_hills_larger_mag` into the run directory, which should be `$BBP_DATA_DIR/run`. Then, run the Broadband Platform in 'expert mode' so that we can select the custom source description file and proceed to select a Chino Hills validation event:
 
 ```
  $ run_bbp.py --expert
@@ -692,7 +692,7 @@ This simulation should again take about 60-90 minutes, once it completes, the pl
  You can find results in $BBP_DATA_DIR/outdata/<simulation ID>
 ```
 
-Now that the simulation is finishes, we can go to the 'outdata' directory printed at the end of the run and look at the results. As before, we can open the html file for a more organized display of the results. Open the goodness of fit plot for this second simulation and compare it against the one we obtained before using the unmodified source description file. The new goodness of fit plot should be similar to the one available in the `$BBP_DIR/doc/examples/chino_hills_larger_mag/results` directory for the modified Chino Hills event with magnitude 5.60, also shown below:
+Now that the simulation is finishes, we can go to the 'outdata' directory printed at the end of the run and look at the results. As before, we can open the html file for a more organized display of the results. Open the goodness of fit plot for this second simulation and compare it against the one we obtained before using the unmodified source description file. The new goodness of fit plot should be similar to the one available in the `$BBP_DIR/../doc/examples/chino_hills_larger_mag/results` directory for the modified Chino Hills event with magnitude 5.60, also shown below:
 
 [[/images/gof-CHINOH-6916980_r0-180-rd50.png|Goodness-of-Fit Plot for Mag 5.60 Chino Hills event]]
 
