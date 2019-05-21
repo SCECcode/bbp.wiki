@@ -29,6 +29,24 @@ Then, in the src directory, users can type:
 
 Unit and Acceptance tests are provided to verify the Broadband platform and it's supporting modules built by the user are functioning as designed. Under certain circumstances, some of these test might fail or print a warning message. While some of these failures might indicate serious problems that will have to be addressed before the platform can used, it is acceptable to ignore some of the warnings. This section lists some issues and their solutions.
 
+#### UnitTests.py
+
+When running UnitTests.py, it will fail with a message similar to:
+
+```
+ $ ./UnitTests.py
+ Traceback (most recent call last):
+   File "./UnitTests.py", line 29, in <module>
+     from test_genslip import TestGenslip
+   File "/mnt/c/scratch/username/bbp/bbp-19.4.0/bbp/tests/test_genslip.py", line 26, in <module>
+     import cmp_bbp
+   File "/mnt/c/scratch/username/bbp/bbp-19.4.0/bbp/tests/cmp_bbp.py", line 25, in <module>
+     from itertools import izip
+ ImportError: cannot import name 'izip'
+```
+
+This message usually appears when users try to run the Broadband Platform with Python 3. At this time, the BBP is not compatible with Python 3, but we expect to migrate BBP to Python 3 as part of our next BBP release. For now, users will need to run the BBP with Python 2.7. 
+
 #### test_bbtoolbox
 
 The test_bbtoolbox unit test will fail on Mac OS X. This is due to the raytracing code in the SDSU method not working on Mac OS X. This is a known issue and we hope to have this issue resolved in a future version of the Broadband Platform.
