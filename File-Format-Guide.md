@@ -34,11 +34,11 @@ SEED = 2379646
 In the SRC file, lines starting with '#' are considered comments and are ignored by the Platform.
 * The first few parameters are used to specify the event magnitude and describe the rupture.
 * Magnitude (Mw) is the moment magnitude of the earthquake.
-* FAULT_LENGTH (KMs) is used to specify the extent of the fault plane in the along strike direction.
-* FAULT_WIDTH (KMs) specifies the dimension of the fault plane in the down dip direction.
-* DEPTH_TO_TOP (Kms positive) specifies how deep the fault plane is located (zero means a surface rupture).
+* FAULT_LENGTH (km) is used to specify the extent of the fault plane in the along strike direction.
+* FAULT_WIDTH (km) specifies the dimension of the fault plane in the down dip direction.
+* DEPTH_TO_TOP (km, positive) specifies how deep the fault plane is located (zero means a surface rupture).
 * LAT_TOP_CENTER (decimal degrees) and LON_TOP_CENTER (decimal degrees) specify the location of the top center point of the fault plane.
-* HYPO_ALONG_STK (KMs positive) and HYPO_DOWN_DIP (KMs positive) specify the hypocenter location within the fault plane, with the (0, 0) coordinate being the TOP_CENTER of the fault plane. Therefore, HYPO_ALONG_STK goes from -(FAULT_LENGTH / 2) to (FAULT_LENGTH / 2), with zero being the mid-point of the fault plane. HYPO_DOWN_DIP starts at zero (top of the plane) and goes down to FAULT_WIDTH. All distances should be provided in kilometers (km).
+* HYPO_ALONG_STK (km positive or negative) and HYPO_DOWN_DIP (km positive) specify the hypocenter location within the fault plane, with the (0, 0) coordinate being the TOP_CENTER of the fault plane. Therefore, HYPO_ALONG_STK goes from -(FAULT_LENGTH / 2) to (FAULT_LENGTH / 2), with zero being the mid-point of the fault plane. HYPO_DOWN_DIP starts at zero (top of the plane) and goes down to FAULT_WIDTH. All distances should be provided in kilometers (km).
 
 ##### Strike and Rake
 
