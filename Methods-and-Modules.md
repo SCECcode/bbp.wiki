@@ -2,7 +2,7 @@ The Broadband Platform is open-source software that is made available under the 
 
 ### Methods
 
-To perform a simulation, a user selects a method, including optional modules. Currently, the Broadband Platform supports the following below. More detailed, per-method documentation is available by clicking on each of the methods below:
+To perform a simulation, a user selects a method, including optional modules. Currently, the Broadband Platform supports the following methods. A brief summary of each method is provided in the  PDFs linked below. Additional references are provided for detailed information:
 
 * [Graves & Pitarka (GP)](pdfs/BBP-GP-2019-04-02.pdf)
 * [SDSU](pdfs/BBP-SDSU_2019-04-02.pdf)
