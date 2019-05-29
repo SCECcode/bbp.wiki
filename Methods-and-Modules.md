@@ -25,6 +25,7 @@ The BBP was originally designed to provide users with a wide flexibility on poss
 * [Irikura Recipe Method 1: uses the RG from the Irikura Recipe; LF and HF from GP](pdfs/BBP-Irikura_Recipe_Method_1-2019-04-03.pdf)
 * [Irikura Recipe Method 2: uses the RG and HF from the Irikura Recipe; LF from GP](pdfs/BBP-Irikura_Recipe_Method_2-2019-04-11.pdf)
 * Composite Source Model (CSM - Under development)
+
 There is currently one site response module (GP) and it is used for all the methods above, whenever site response is needed.
 
 #### Post-processing Modules
