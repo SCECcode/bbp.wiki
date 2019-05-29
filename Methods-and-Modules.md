@@ -8,7 +8,7 @@ The Broadband Platform consists of a series of modules. There are two main types
 
 All simulations must include a module that creates synthetic seismograms. In some methods, there are separate low-frequency and high-frequency modules, while in other methods, these two steps are done by a single module. Rupture generation and site response are optional science modules. Users may select the following different implementations of each of these modules:
 
-* Rupture generation (RG): GP, UCSB, SONG, Irikura Recipe Method 1
+* Rupture modeling or rupture generation (RG): GP, UCSB, EXSIM, SONG, Irikura Recipe
 * Low-frequency (LF): GP, UCSB, EXSIM
 * High-frequency (HF): GP, UCSB, SDSU, EXSIM, Irikura Recipe Method 2
 * Site response (SR): GP
@@ -20,12 +20,12 @@ The BBP was originally designed to provide users with a wide flexibility on poss
 * [Graves & Pitarka (GP): uses RG, LF, and HF from GP](pdfs/BBP-GP-2019-04-02.pdf)
 * [SDSU: uses RG and LF from GP and HF from SDSU](pdfs/BBP-SDSU_2019-04-02.pdf)
 * [UCSB: uses RG, LF, and HF from UCSB](pdfs/BBP-UCSB-2019-04-09.pdf)
-* [EXSIM: uses RG, ](pdfs/BBP-ExSIM-2019-04-09.pdf)
-* [SONG](pdfs/BBP-Song-2019-04-03.pdf)
-* [Irikura Recipe Method 1](pdfs/BBP-Irikura_Recipe_Method_1-2019-04-03.pdf)
-* [Irikura Recipe Method 2](pdfs/BBP-Irikura_Recipe_Method_2-2019-04-11.pdf)
+* [EXSIM: uses RG, LF, and HF form EXSIM](pdfs/BBP-ExSIM-2019-04-09.pdf)
+* [SONG: used RG from SONG; LF and HF from GP](pdfs/BBP-Song-2019-04-03.pdf)
+* [Irikura Recipe Method 1: uses the RG from the Irikura Recipe; LF and HF from GP](pdfs/BBP-Irikura_Recipe_Method_1-2019-04-03.pdf)
+* [Irikura Recipe Method 2: uses the RG and HF from the Irikura Recipe; LF from GP](pdfs/BBP-Irikura_Recipe_Method_2-2019-04-11.pdf)
 * Composite Source Model (CSM - Under development)
-
+There is currently one site response module (GP) and it is used for all the methods above, whenever site response is needed.
 
 #### Post-processing Modules
 
