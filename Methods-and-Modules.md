@@ -15,7 +15,7 @@ All simulations must include a module that creates synthetic seismograms. In som
 
 ### Methods
 
-The BBP was originally designed to provide users with a wide flexibility on possible module (section above) combinations. However, the BBP evolved into suites of preferred combinations, which we refer to as "methods". Currently, BBP users can select the following methods, with the list of modules associated with the method. A brief summary of each method is provided in the PDFs linked below, which include references pointing to more detailed publications:
+The BBP was originally designed to provide users with a wide flexibility on possible module (section above) combinations. However, the BBP evolved into suites of preferred combinations, which we refer to as "methods". Currently, BBP users can select to compute simulations with any of 7 distinct methods, as listed below. A brief summary of each method is provided in the PDFs linked below, which include references pointing to more detailed publications:
 
 * [Graves & Pitarka (GP): uses RG, LF, and HF from GP](pdfs/BBP-GP-2019-04-02.pdf)
 * [SDSU: uses RG and LF from GP and HF from SDSU](pdfs/BBP-SDSU_2019-04-02.pdf)
