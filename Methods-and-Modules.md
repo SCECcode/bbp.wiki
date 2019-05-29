@@ -6,16 +6,16 @@ The Broadband Platform consists of a series of modules. There are two main types
 
 #### Science Modules
 
-All simulations must include a module that creates synthetic seismograms. In some methods, there are separate low-frequency and high-frequency modules, while in other methods, these two steps are done by a single module. Rupture generation and site response are optional science modules. Users may select the following different implementations of each of these modules:
+All simulations must include some description of the source and a process by which to compute synthetic seismograms. We refer to the source description or modeling module as rupture generators (RG). In some methods, the seismogram computation is performed using separate low-frequency (LF) and high-frequency (HF) modules, while in other methods, these two steps are performed within a single module. Site response (SR) is an optional science module used to modify the seismograms to account for site conditions different that those computed based on reference velocity models. The science modules currently implemented in the BBP are:
 
-* Rupture modeling or rupture generation (RG): GP, UCSB, EXSIM, SONG, Irikura Recipe
+* Rupture generation (RG): GP, UCSB, EXSIM, SONG, Irikura Recipe
 * Low-frequency (LF): GP, UCSB, EXSIM
 * High-frequency (HF): GP, UCSB, SDSU, EXSIM, Irikura Recipe
 * Site response (SR): GP
 
 ### Methods
 
-The BBP was originally designed to provide users with a wide flexibility on possible module (section above) combinations. However, the BBP evolved into suites of preferred combinations, which we refer to as "methods". Currently, BBP users can select to compute simulations with any of 7 distinct methods, as listed below. A brief summary of each method is provided in the PDFs linked below, which include references pointing to more detailed publications:
+The BBP was originally designed to provide users with a wide flexibility on possible module (section above) combinations. However, the BBP evolved into suites of preferred module combinations, which we refer to as "methods". Currently, BBP users can compute simulations from any of 7 distinct methods (listed below with their associated modules). A brief summary of each method is provided in the PDFs linked below, which includes references pointing to more detailed publications:
 
 * [Graves & Pitarka (GP): uses RG, LF, and HF from GP](pdfs/BBP-GP-2019-04-02.pdf)
 * [SDSU: uses RG and LF from GP and HF from SDSU](pdfs/BBP-SDSU_2019-04-02.pdf)
