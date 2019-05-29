@@ -10,7 +10,7 @@ All simulations must include a module that creates synthetic seismograms. In som
 
 * Rupture modeling or rupture generation (RG): GP, UCSB, EXSIM, SONG, Irikura Recipe
 * Low-frequency (LF): GP, UCSB, EXSIM
-* High-frequency (HF): GP, UCSB, SDSU, EXSIM, Irikura Recipe Method 2
+* High-frequency (HF): GP, UCSB, SDSU, EXSIM, Irikura Recipe
 * Site response (SR): GP
 
 ### Methods
