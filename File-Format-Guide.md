@@ -179,7 +179,7 @@ Currently available 1D velocity models are:
 999.000000   7.800000   4.500000   3.300000     450.00     225.00
 ```
 
-[[/images/labasin500.png|Velocity Profile for LA Basin]]
+![Velocity Profile for LA Basin](images/labasin500.png)
 
 #### Mojave
 
