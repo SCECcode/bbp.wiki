@@ -3,8 +3,8 @@ The Southern California Earthquake Center (SCEC) Broadband Platform (BBP) is a s
 ## Latest Release
 The most recent version of the SCEC Broadband Platform is version 19.4 which was released in May 2019. The BBP 19.4 software can be downloaded from:
 
-* SCEC's [Broadband Platform GitHub repository](https://github.com/SCECcode/bbp) (Released June 2019)
-* SCEC's Broadband Platform Github Wiki Documentation](https://github.com/SCECcode/bbp/wiki)
+* [Broadband Platform GitHub repository](https://github.com/SCECcode/bbp) (Released June 2019)
+* [Broadband Platform Github Wiki Documentation](https://github.com/SCECcode/bbp/wiki)
 
 We recommend that all new users work with BBP 19.4 because the version adds new capabilities and provides improvements to the methods provided in earlier releases of the Broadband Platform. Existing BBP users should review the [Broadband Platform 19.4 release notes](./Release-Notes) and should upgrade to this new version if the improvements included in it are important to their specific use of the platform. Previous versions of the Broadband Platform are available for users that want to reproduce results produced with earlier versions of the Platform. Please review the [BBP installation instructions](./Installation) for details on how to download and install the BBP 19.4 on your local computer.
 
