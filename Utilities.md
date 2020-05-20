@@ -153,7 +153,9 @@ Once users have set up their station list (or confirmed that the station list fr
 As an example, assuming the Landers validation event, an input folder named "my_sims" and a "p-" prefix and a "-model1" suffix, users can run the tool with:
 
 ```
- $ import_bbp_simulation.py --prefix "p-" --suffix="-model1" --input_dir my_sims --src_file $BBP_VAL/Landers/common/landers_v14_02_1.src --station_list $BBP_VAL/Landers/common/landers_v19_06_2.stl --sim_id 20200501
+ $ import_bbp_simulation.py --prefix "p-" --suffix="-model1" --input_dir my_sims
+   --src_file $BBP_VAL/Landers/common/landers_v14_02_1.src
+   --station_list $BBP_VAL/Landers/common/landers_v19_06_2.stl --sim_id 20200501
 ```
 
 Please note the equal and extra quotes for the suffix parameter as the name starts with a dash. Also, please make sure the BBP_DATA_DIR variable is set up before running the tool so that the files can be copied to the right place. The value provided for the sim_id needs to be unique (not one from a previously ran simulation).
@@ -191,7 +193,8 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
  ? 3
  ================================================================================
 
- The Broadband Platform includes several scientific methods that can be used to calculate synthetic seismograms.
+ The Broadband Platform includes several scientific methods that can be used
+ to calculate synthetic seismograms.
 
  Choose a Method to use in this Broadband validation simulation:
  (1) GP (Graves & Pitarka)
@@ -204,14 +207,19 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
  ? 1
  ================================================================================
 
- Each validation package includes a default source description (SRC) file for a historical event. Would you like to provide a different file instead of the default file provided? Answer 'no' here if you would like to use the standard source file for this event.
+ Each validation package includes a default source description (SRC) file for a
+ historical event. Would you like to provide a different file instead of the default
+ file provided? Answer 'no' here if you would like to use the standard source
+ file for this event.
 
  Do you want to provide a custom source file (y/n)? n
  ================================================================================
  SRC file: /home/jane/bbp/bbp_val/Landers/common/landers_v14_02_1.src
  ================================================================================
 
- When starting a simulation from a source description (SRC) file, the Broadband Platform workflow should include a rupture generator. Answer 'yes' here unless providing a complex Standard Rupture Format (SRF) file.
+ When starting a simulation from a source description (SRC) file, the Broadband
+ Platform workflow should include a rupture generator. Answer 'yes' here unless
+ providing a complex Standard Rupture Format (SRF) file.
 
  Do you want to run the rupture generator (y/n)? y
  ================================================================================
@@ -229,7 +237,9 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
 
  Site Response
  =============
- Running a site response module is an optional step while running a Broadband Platform simulation. It requires a station list file containing the Vs30 values for each station location.
+ Running a site response module is an optional step while running a Broadband
+ Platform simulation. It requires a station list file containing the Vs30 values
+ for each station location.
 
  Do you want to run the site response module (y/n)? y
 
@@ -243,7 +253,8 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
  Do you want to generate acceleration seismograms' plots (y/n)? y
  ================================================================================
 
- The Broadband Platform can generate comparison plots of the validation data against GMPEs to show how GMPEs match the recorded data for a certain event.
+ The Broadband Platform can generate comparison plots of the validation data
+ against GMPEs to show how GMPEs match the recorded data for a certain event.
 
  Do you want to generate a GMPE comparison plot (y/n)? y
  ================================================================================
@@ -258,12 +269,15 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
 
  Goodness-of-Fit Plot
  ====================
- Running a goodness-of-fit (GoF) module is an optional  step while running a Broadband Platform simulation. It creates a comparison plot showing how well the  calculated seismograms fit recorded data.
+ Running a goodness-of-fit (GoF) module is an optional  step while running a
+ Broadband Platform simulation. It creates a comparison plot showing how well the
+ calculated seismograms fit recorded data.
 
  Do you want to run a goodness-of-fit module (y/n)? y
  ================================================================================
 
- Users can optionally select a Goodness of Fit module to plot a comparison of how well the simulated seismograms match the recorded data in a historical event.
+ Users can optionally select a Goodness of Fit module to plot a comparison of
+ how well the simulated seismograms match the recorded data in a historical event.
 
  Choose a Goodness of Fit (GOF) Module:
  (1) GP
@@ -274,7 +288,8 @@ The "-g" flag tells the BBP not to run the simulation itself, only generate the 
 
  Additional Metrics
  ==================
- Calculating additional metrics is an optional step on the Broadband Platform. It creates additional plots and data files that can be used to study the simulation.
+ Calculating additional metrics is an optional step on the Broadband Platform.
+ It creates additional plots and data files that can be used to study the simulation.
 
  Do you want to calculate additional metrics (y/n)? n
  XML file /home/jane/bbp/bbp_data/xml/9996390.xml generated, not running workflow.
