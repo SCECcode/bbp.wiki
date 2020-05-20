@@ -108,3 +108,184 @@ The 'bbp_converge.py' tool included in the 'utils/batch' directory can be used w
 ```
  $ bbp_converge.py --ns 1000 -i <input_directory> -o <output_plot_file.png> -c <method>
 ```
+
+### Importing Simulation Data
+
+The "import_bbp_simulation.py" tool included in the "utils/misc" folder can be used to import a set of simulation results calculated outside of the BBP into the Platform for post-processing. For example, users can compute simulation results using a method outside of the BBP and then run the standard BBP post-processing tools to compare their results against recorded data from one of the BBP validation events. For a list of validation events available on the Platform, please refer to folders inside the $BBP_VAL directory.
+
+The first step in running the Broadband Platform to process data calculated outside of the BBP is to import the simulated data and convert it to the format expected by the BBP. Users can use the "import_bbp_simulation.py" tool available in the "utils/misc" directory to perform some of these steps. The tool assumes the seismograms are already in BBP format but need to be renamed and copied into a simulation directory.
+
+The command-line options available for the "import_bbp_simulation.py" tool are:
+
+```
+ $ import_bbp_simulation.py --help
+ usage: import_bbp_simulation.py [-h] --sim_id SIM_ID --src_file SRC_FILE
+                                --station_list STATION_LIST --input_dir
+                                INPUT_DIR [--prefix PREFIX] [--suffix SUFFIX]
+
+ Create a BBP simulation from a set of seismograms.
+
+ optional arguments:
+  -h, --help            show this help message and exit
+  --sim_id SIM_ID       simulation id
+  --src_file SRC_FILE, --src SRC_FILE
+                        src file
+  --station_list STATION_LIST, --stl STATION_LIST
+                        station list
+  --input_dir INPUT_DIR, -i INPUT_DIR
+                        input directory
+  --prefix PREFIX, -p PREFIX
+                        prefix for input files
+  --suffix SUFFIX, -s SUFFIX
+                        suffix for input files
+```
+
+The tool assumes users have a folder containing velocity and acceleration files for a set of stations. It provides some flexibility on the naming but velocity and acceleration filenames will need to follow the format:
+
+```
+ <prefix><station_name><suffix>.vel.bbp and <prefix><station_name><suffix>.acc.bbp
+```
+
+The prefix and suffix can be specified using command-line options and are optional. The station_names need to match the station names from the station list. The tool will parse the station list and look for both velocity and acceleration files for each station -- both are required. If users have simulated data for all stations for a validation event, they can simply use the station list file already available in the validation package. If data is available for only a subset of stations, users will first need to make a copy of the station list and edit it to delete stations not included in the simulation set.
+
+Once users have set up their station list (or confirmed that the station list from the validation event matches the data that is available), users can run the "import_bbp_simulation.py" tool. The tool will copy the input files and create a simulation folder for this simulation.
+
+As an example, assuming the Landers validation event, an input folder named "my_sims" and a "p-" prefix and a "-model1" suffix, users can run the tool with:
+
+```
+ $ import_bbp_simulation.py --prefix "p-" --suffix="-model1" --input_dir my_sims --src_file $BBP_VAL/Landers/common/landers_v14_02_1.src --station_list $BBP_VAL/Landers/common/landers_v19_06_2.stl --sim_id 20200501
+```
+
+Please note the equal and extra quotes for the suffix parameter as the name starts with a dash. Also, please make sure the BBP_DATA_DIR variable is set up before running the tool so that the files can be copied to the right place. The value provided for the sim_id needs to be unique (not one from a previously ran simulation).
+
+Once the simulation files are copied, users will need to run the BBP. This will be a two-step process. First, users will need to create an XML file for the simulation. Users can run the BBP with the following command-line options:
+
+```
+ $ run_bbp.py -g --expert
+```
+
+The "-g" flag tells the BBP not to run the simulation itself, only generate the XML file. The "--expert" flag may be used to customize the simulation parameters (e.g. selecting a custom station file). Here's one example of running the Broadband Platform with the Landers validation event:
+
+```
+ $ run_bbp.py --expert -g
+ Welcome to the SCEC Broadband Platform version 19.4.0.
+ ================================================================================
+
+ Please select the Broadband Platform mode of operation:
+   * Validation - Simulates a historical event
+   * Scenario   - Runs a user-defined hypothetical event
+
+ Do you want to perform a validation simulation (y/n)? y
+ ================================================================================
+
+ Please select a validation event from the list below:
+
+ (1) Alum Rock
+ (2) Chino Hills
+ (3) Landers
+ (4) NR
+ (5) North Palm Springs
+ (6) Parkfield
+ (7) SanSimeon
+ (8) Whittier
+ ? 3
+ ================================================================================
+
+ The Broadband Platform includes several scientific methods that can be used to calculate synthetic seismograms.
+
+ Choose a Method to use in this Broadband validation simulation:
+ (1) GP (Graves & Pitarka)
+ (2) UCSB
+ (3) SDSU
+ (4) EXSIM
+ (5) Song
+ (6) Irikura Recipe Method 1 (Irikura1)
+ (7) Irikura Recipe Method 2 (Irikura2)
+ ? 1
+ ================================================================================
+
+ Each validation package includes a default source description (SRC) file for a historical event. Would you like to provide a different file instead of the default file provided? Answer 'no' here if you would like to use the standard source file for this event.
+
+ Do you want to provide a custom source file (y/n)? n
+ ================================================================================
+ SRC file: /home/jane/bbp/bbp_val/Landers/common/landers_v14_02_1.src
+ ================================================================================
+
+ When starting a simulation from a source description (SRC) file, the Broadband Platform workflow should include a rupture generator. Answer 'yes' here unless providing a complex Standard Rupture Format (SRF) file.
+
+ Do you want to run the rupture generator (y/n)? y
+ ================================================================================
+
+ Station Selection
+ =================
+ Would you like to:
+   (1) generate seismograms for all stations in the validation package
+       OR
+   (2) provide a custom list with a subset of the stations
+ ? 1
+ ================================================================================
+ STL file: /home/jane/bbp/bbp_val/Landers/common/landers_v19_06_2.stl
+ ================================================================================
+
+ Site Response
+ =============
+ Running a site response module is an optional step while running a Broadband Platform simulation. It requires a station list file containing the Vs30 values for each station location.
+
+ Do you want to run the site response module (y/n)? y
+
+ Please select a site response module to use in this Broadband simulation:
+ (1) GP (Graves & Pitarka)
+ (2) PySeismoSoil
+ ? 1
+ ================================================================================
+ Do you want to generate velocity seismograms' plots (y/n)? y
+ ================================================================================
+ Do you want to generate acceleration seismograms' plots (y/n)? y
+ ================================================================================
+
+ The Broadband Platform can generate comparison plots of the validation data against GMPEs to show how GMPEs match the recorded data for a certain event.
+
+ Do you want to generate a GMPE comparison plot (y/n)? y
+ ================================================================================
+
+ Please select a GMPE set to use in the comparison (number of name are ok):
+
+ (1) CENA GROUP 1
+ (2) NGA-West1
+ (3) NGA-West2
+ ? 3
+ ================================================================================
+
+ Goodness-of-Fit Plot
+ ====================
+ Running a goodness-of-fit (GoF) module is an optional  step while running a Broadband Platform simulation. It creates a comparison plot showing how well the  calculated seismograms fit recorded data.
+
+ Do you want to run a goodness-of-fit module (y/n)? y
+ ================================================================================
+
+ Users can optionally select a Goodness of Fit module to plot a comparison of how well the simulated seismograms match the recorded data in a historical event.
+
+ Choose a Goodness of Fit (GOF) Module:
+ (1) GP
+ (2) SDSU
+ (3) Both
+ ? 1
+ ================================================================================
+
+ Additional Metrics
+ ==================
+ Calculating additional metrics is an optional step on the Broadband Platform. It creates additional plots and data files that can be used to study the simulation.
+
+ Do you want to calculate additional metrics (y/n)? n
+ XML file /home/jane/bbp/bbp_data/xml/9996390.xml generated, not running workflow.
+```
+
+Please note the xml file generated by the BBP (it is listed in the last line). A couple of things to note are that since the simulation data is already generated outside of the Platform, it does not matter what simulation method is selected (not what site response module is selected). If users created a custom station list, they should select the "custom" option after selecting to run the rupture generator and then provide the path for the station list created for this simulation. Finally, users should select the GP Goodness-of-Fit module and request velocity and acceleration plots.
+
+Once that step is completed, users will need to run the BBP a second time using the following options:
+
+```
+ $ run_bbp.py -m -s <sim_id> -x <xml_file> -r plot_map
+```
+
+The "sim_id" should match the value specified by the user when running the "import_bbp_simulation.py" tool. The "xml_file" should be the xml file created by the BBP when it was called the first time (see above). It is important not to forget to specify the "-r plot_map" flag as this flag will tell the BBP to skip the seismogram generation steps and go directly to the post-processing stage.
