@@ -11,7 +11,7 @@ The Broadband Platform has the following software dependencies in order to compi
   * Pyproj 2.6.1+
   * Numba 0.55.2+
 * GNU compilers (gcc, gfortran) 8.3+
-  * FFTW library 3.2.1+
+  * FFTW library 3.3.8
 
 Please make sure they are installed in your computer before you continue with the BBP installation process. Depending on the specific NumPy, SciPy, and Matplotlib versions users installed in their systems, they may experience certain "Future Warning" messages while running the BBP. In this case, upgrading NumPy, SciPy, and/or Matplotlib will usually make the warning messages disappear. We used the package versions listed above to run the Unit and Acceptance tests.
 
