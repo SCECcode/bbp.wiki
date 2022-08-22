@@ -4,15 +4,15 @@ Installing the Broadband Platform involves obtaining a copy of the code and buil
 
 The Broadband Platform has the following software dependencies in order to compile and run:
 
-* Python v2.7.10+ with
-  * Matplotlib 1.4.3+
-  * NumPy 1.14.2+
-  * SciPy 1.0.0+
-  * Pyproj 1.9.2+
-* GNU compilers (gcc, gfortran) 5.1.1+
-  * FFTW library 3.3.4+
+* Python v3.8.8+ with
+  * Matplotlib 3.3.4+
+  * NumPy 1.22.2+
+  * SciPy 1.6.2+
+  * Pyproj 2.6.1+
+* GNU compilers (gcc, gfortran) 8.3.0+
+  * FFTW library 3.3.8
 
-Please make sure they are installed in your computer before you continue with the BBP installation process. Depending on the specific NumPy, SciPy, and Matplotlib versions users installed in their systems, they may experience certain "Future Warning" messages while running the BBP. In this case, upgrading NumPy, SciPy, and/or Matplotlib will usually make the warning messages disappear. We used the package versions listed above to run the Unit and Acceptance tests. Please note that, at this time, the Broadband Platform is not compatible with Python 3. We expect to migrate the BBP to Python 3 in our next release.
+Please make sure they are installed in your computer before you continue with the BBP installation process. Depending on the specific NumPy, SciPy, and Matplotlib versions users installed in their systems, they may experience certain "Future Warning" messages while running the BBP. In this case, upgrading NumPy, SciPy, and/or Matplotlib will usually make the warning messages disappear. We used the package versions listed above to run the Unit and Acceptance tests.
 
 ### Easy Installation
 
