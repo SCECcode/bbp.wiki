@@ -1,4 +1,4 @@
-The Southern California Earthquake Center (SCEC) Broadband Platform (BBP) is a software system that can generate 0-20+ Hz seismograms for historical and scenario earthquakes in California, Eastern North America, and Japan using several alternative computational methods.
+The Statewide California Earthquake Center (SCEC) Broadband Platform (BBP) is a software system that can generate 0-20+ Hz seismograms for historical and scenario earthquakes in California, Eastern North America, and Japan using several alternative computational methods.
 
 ## Latest Release
 The most recent version of the SCEC Broadband Platform is version 22.4 which was released in September 2022. The BBP 22.4 software can be downloaded from:

@@ -11,5 +11,6 @@ BBP Documentation
 + [File Format Guide](./File-Format-Guide)
 + [Utilities](./Utilities)
 + [FAQ](./FAQ)
++ [Quakeworx](./Quakeworx.md)
 + [Troubleshooting](./Troubleshooting)
 + [Acknowledging](./Acknowledging)
