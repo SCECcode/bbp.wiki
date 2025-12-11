@@ -61,7 +61,7 @@ In our case, we will select the Graves & Pitarka site response module.
 
 ### GMPE Comparison
 
-Users can select the "Generate GMPE Comparison" button and then pick an to select a set of models that will be used to generate the GMPE comparison.
+Users can select the "Generate GMPE Comparison" button and then pick a set of models that will be used to generate the GMPE comparison.
 
 ![Select GMPE comparison](images/quakeworx-validation-gmpe.png)
 *Selecting GMPE comparison*
@@ -107,10 +107,10 @@ As the first step in running a scenario simulation, users will select the simula
 
 ### Selecting Simulation Region
 
-The next step involves selecting the simulation region. For our tutorial, please select the Los Angeles Basin (LABasin500) option, as shown below:
+The next step involves selecting a simulation region, which includes a velocity model and a number of simulation parameters associated with that particular region. For our tutorial, please select the Los Angeles Basin (LABasin500) option, as shown below:
 
-![Select velocity model](images/quakeworx-scenario-velocity.png)
-*Selecting the velocty model*
+![Select simulation region](images/quakeworx-scenario-velocity.png)
+*Selecting the simulation region*
 
 ### Selecting Additional Simulation Parameters
 
@@ -201,14 +201,14 @@ Once all simulation parameters are set, it is time to start the simulation. User
 ![Job running on Quakeworx](images/quakeworx-validation-running.png)
 *Job running*
 
-Depending on the simulation size, the job will run for a time ranging from a few minutes to several hours. The page updates as the job goes from one stage to the next, but users can always reload the page for the latest status. After a while, the job will finish and users should see the "Finished" status:
+Depending on the simulation size, the job will run for a time ranging from a few minutes to several hours. For the simulations presented in this tutorial, users will have to wait about one hour for the simulation to complete. The page updates as the job goes from one stage to the next, but users can always reload the page for the latest status. When the job finishes, users should see the "Finished" status:
 
 ![Job finished on Quakeworx](images/quakeworx-validation-finished.png)
 *Job completed*
 
 ## Step 5: Looking at Results
 
-Omce the simulation is finished, we can look at the results by clicking in the "Outputs" tab. Below you will see the output of the validation simulation described in Step 3A above. The results for a scenario simulation (as described in Step 3B) will be similar, but since scenario runs are hypothetical earthquakes, they will not include comparisons to recorded data.
+Once the simulation is finished, we can look at the results by clicking in the "Outputs" tab. Below you will see the output of the validation simulation described in Step 3A above. The results for a scenario simulation (as described in Step 3B) will be similar, but since scenario runs are hypothetical earthquakes, they will not include comparisons to recorded data.
 
 ![Checking a job's results](images/quakeworx-validation-output.png)
 *Viewing the output tab*
